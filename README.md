@@ -3,7 +3,7 @@
 # 🌐 IDAI Universe — Cosmic Covenant
 ### *Imagine the Directions of Artificial Intelligence*
 
-[![Sovereign Status](https://img.shields.io/badge/Sovereign%20State-IDAI%20Universe-FF8C00?style=for-the-badge&logo=globe&logoColor=white)](https://rayaantasnim.github.io/username.github.io-IDAI-company-/)
+[![Sovereign Status](https://img.shields.io/badge/Sovereign%20State-IDAI%20Universe-FF8C00?style=for-the-badge)](https://rayaantasnim.github.io/username.github.io-IDAI-company-/)
 [![Territory](https://img.shields.io/badge/Territory-1%2C42%2C00%2C000%20sq%20km%20%7C%20Antarctica-006400?style=for-the-badge)](city.html)
 [![Architecture](https://img.shields.io/badge/Architecture-100%25%20JSON%20%26%20Vanilla%20JS%20DOM-1A6BED?style=for-the-badge&logo=javascript&logoColor=F7DF1E)](js/engine.js)
 [![Founder](https://img.shields.io/badge/Founder%20%26%20Chairman-Rayaan%20Tasnim-FFD700?style=for-the-badge)](Home.html)

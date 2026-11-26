@@ -470,10 +470,6 @@
       stars.appendChild(s);
     }
 
-    const driftStyle = document.createElement('style');
-    driftStyle.textContent = '@keyframes drift{0%{transform:translateY(0px)}100%{transform:translateY(-20px)}}';
-    document.head.appendChild(driftStyle);
-
     setTimeout(() => {
       document.querySelectorAll('.stars div').forEach((el) => {
         const t = Math.random() * 6 + 4;
@@ -878,6 +874,32 @@
     }
   }
 
+  function injectStructuredData(siteConfig) {
+    const descEl = document.querySelector('meta[name="description"]');
+    const canonEl = document.querySelector('link[rel="canonical"]');
+    const ogImgEl = document.querySelector('meta[property="og:image"]');
+    const ld = {
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name: document.title,
+      description: descEl ? descEl.getAttribute('content') : '',
+      url: canonEl ? canonEl.getAttribute('href') : window.location.href,
+      image: ogImgEl ? ogImgEl.getAttribute('content') : '',
+      author: {
+        '@type': 'Person',
+        name: (siteConfig && siteConfig.founder) || 'Rayaan Tasnim'
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: (siteConfig && siteConfig.siteName) || 'IDAI Universe — Cosmic Covenant'
+      }
+    };
+    const script = document.createElement('script');
+    script.type = 'application/ld+json';
+    script.textContent = JSON.stringify(ld);
+    document.head.appendChild(script);
+  }
+
   async function bootstrap() {
     const page = (document.body && document.body.dataset && document.body.dataset.page)
       ? document.body.dataset.page.trim().toLowerCase()
@@ -892,6 +914,8 @@
         fetchJSON('data/site.json'),
         fetchJSON(`data/${page}.json`)
       ]);
+
+      injectStructuredData(siteConfig);
 
       if (page === 'opening') {
         startOpeningSequence(pageData, contentReceiver || document.body);
