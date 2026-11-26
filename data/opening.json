@@ -1,0 +1,16 @@
+{
+  "page": "opening.html",
+  "title": "IDAI: Cosmic Covenant",
+  "logo": {
+    "src": "assets/images/sovereignty/flag-and-identity/IDAI-Logo.jpg",
+    "alt": "IDAI Cosmic Covenant Logo"
+  },
+  "decorativeLines": 3,
+  "taglines": [
+    "Imagine the Direction of AI",
+    "Inspiring Trust Through Innovation",
+    "No matter how advanced you can believe AI to be, it's greater still."
+  ],
+  "loadingText": "IDAI UNIVERSE INITIALIZING...",
+  "redirectHref": "Intro.html"
+}

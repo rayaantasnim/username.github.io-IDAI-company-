@@ -1,0 +1,16 @@
+{
+  "name": "idai-universe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IDAI Universe: Inspiring Trust Through Innovation.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js",
+    "lint": "for f in server.js js/*.js; do node --check \"$f\" || exit 1; done"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

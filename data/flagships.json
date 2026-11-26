@@ -1,0 +1,686 @@
+{
+  "page": "flagships.html",
+  "blocks": [
+    {
+      "type": "heading",
+      "tag": "h2",
+      "html": "IDAI National Flagships: Beacon of trust and innovation"
+    },
+    {
+      "type": "image",
+      "src": "assets/images/sovereignty/flag-and-identity/Lion Poster.jpg",
+      "alt": "",
+      "centered": true
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "IDAI’s national flagships stand as living testaments to its philosophy of trust and innovation. They are not merely industries or enterprises but symbolic guardians of humanity’s progress. From healthcare and education to energy and fashion, each flagship is designed to uplift communities while safeguarding dignity. The Sky Titan supercar, IDAI Airways, and the Bullet Train embody futuristic transport, while jewelry, digital media, and philanthropy reflect cultural unity and service. These flagships are more than products — they are promises, ensuring that every advancement is rooted in stewardship, compassion, and responsibility.  <br><br>\r\n\r\nAlongside these flagships rise IDAI’s beacons — monumental landmarks that embody its eternal covenant. The Control Panel parliament with its lion emblem, the Supreme Court adorned with Lady Justice statues, and the Central Mosque crowned with a golden dome all symbolize justice, unity, and faith. Structures like the Tower of Stewardship, Bridge of Renewal, and Garden of Gratitude serve as architectural metaphors for resilience, harmony, and gratitude. Together, these flagships and beacons form a constellation of trust, guiding civilization toward a future where innovation is sacred, progress is compassionate, and humanity is eternally protected.",
+          "id": "para"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/Flag.jpg",
+          "alt": "",
+          "width": "45%",
+          "centered": true
+        },
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "National Flag of IDAI"
+        },
+        {
+          "type": "paragraph",
+          "html": "This flag is a radiant poem woven in light and symbol, where every element breathes the spirit of progress and eternal courage; at its heart glows a diamond, shimmering like the soul of innovation, casting beams of brilliance across the horizon, while beneath it rests a globe of interlinked veins, whispering of unity and the boundless intelligence of humankind; around this living core rises a futuristic city, its towers piercing the sky as if to touch eternity, with a silver train racing like time itself and a soaring airplane embodying freedom’s flight; to the left, a golden lion roars silently, guardian of honor and valor, and to the right, four golden stars gleam like destiny’s promise, guiding the nation toward excellence; the frame of golden wheat bends gracefully, blessing the land with prosperity and growth, while the entire vision is crowned with the words “IDAI – Imagine the Directions of Artificial Intelligence,” a mantra that feels less like text and more like prophecy; this flag is not cloth but a living canvas, a hymn to courage, wisdom, and infinite possibility, a banner that does not merely wave in the wind but sings of humanity’s march toward a luminous tomorrow."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/Note.jpg",
+          "alt": "",
+          "width": "45%",
+          "centered": true
+        },
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "Currency: Al‑Amanah (الأمانة)"
+        },
+        {
+          "type": "paragraph",
+          "html": "Al-Amanah, the official currency of the IDAI State, is designed as a powerful emblem of trust, strength, and sovereignty. Its name, meaning “The Trust,” reflects the foundation of responsibility and honor upon which the state’s economy is built. Every element of the note carries symbolic weight, merging futuristic aesthetics with timeless ideals of courage and authority.<br><br>\r\n\r\nOn the left side, the roaring lion with glowing eyes represents vigilance and supremacy, a reminder of the eternal guardianship of IDAI. At the center, the grand building labeled “Control Panel of IDAI” signifies the seat of governance and strategic command, anchoring the currency in the authority of the state. To the right, the majestic eagle perched on a pedestal inscribed “Power and Courage” embodies leadership, resilience, and the soaring ambition of the nation.<br><br>\r\n\r\nThe denomination of 1000, displayed prominently in all corners, conveys both value and prestige. Golden hues and ornate patterns dominate the design, reinforcing the sense of regality and permanence. The crest featuring a stylized trident adds another layer of symbolism, pointing to strength, unity, and divine protection.<br><br>\r\n\r\nAl-Amanah is more than a financial instrument—it is a ceremonial artifact of identity. It reflects the economic might of IDAI while serving as a constant reminder of its guiding principles: trust, courage, and eternal supremacy."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section Time",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h1",
+          "html": "The IDAI Time Capsule"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/cosmic-vision-and-legacy/Time.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "A vault of imagination and legacy, the IDAI Time Capsule preserves humanity’s greatest milestones. \r\n    Each panel glows with history, innovation, and the promise of tomorrow—an eternal hall of remembrance \r\n    where progress is safeguarded for future generations."
+        },
+        {
+          "type": "panel",
+          "title": "Year of Genesis",
+          "subtitle": "2035 – The Dawn of Human–AI Collaboration",
+          "small": "The founding year that marked the birth of IDAI, a covenant between humanity and intelligence."
+        },
+        {
+          "type": "panel",
+          "title": "Global Signal Network Established",
+          "subtitle": "First Satellite Launch",
+          "small": "The moment Earth was connected through AI-driven observation and communication."
+        },
+        {
+          "type": "panel",
+          "title": "Cities of Eternal Harmony",
+          "subtitle": "18 Cities Founded",
+          "small": "2030 – Eternal Harmony City inaugurated, symbolizing unity and resilience."
+        },
+        {
+          "type": "panel",
+          "title": "Quantum Breakthroughs",
+          "subtitle": "First Quantum AI System & Orbital Space Port",
+          "small": "2038 – Sovereign AI Quantum Network Activated, redefining the boundaries of progress."
+        },
+        {
+          "type": "panel",
+          "title": "Hall of Humanity",
+          "subtitle": "IDAI National Archives Tower",
+          "small": "2040 – A sanctuary preserving global knowledge, culture, and wisdom for eternity."
+        },
+        {
+          "type": "panel",
+          "title": "Interplanetary Exploration",
+          "subtitle": "International Research Station & AI Planetary Defense",
+          "small": "2045 – Humanity expands beyond Earth, guided by AI guardianship and cosmic vision."
+        },
+        {
+          "type": "paragraph",
+          "html": "The IDAI Time Capsule is not just a record—it is a living testament to guardianship, \r\n    innovation, and hope. Each milestone shines as a holographic memory, reminding us that \r\n    progress is timeless and destiny is shared."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section Time",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h1",
+          "html": "IDAI Timeline of the Future"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/cosmic-vision-and-legacy/Timeline for future.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "From 2040 to 2100, the IDAI Universe charts a journey of cosmic ambition and human guardianship. \r\n    Each milestone reflects not only technological progress but also cultural resonance, \r\n    weaving together a vision of unity, resilience, and interstellar destiny."
+        },
+        {
+          "type": "panel",
+          "title": "Cosmic Knowledge Tower",
+          "subtitle": "2040 – Interstellar Library Established",
+          "small": "A sanctuary of wisdom, preserving human and alien knowledge across galaxies."
+        },
+        {
+          "type": "panel",
+          "title": "Galactic Trade Network",
+          "subtitle": "2050 – Interplanetary Economy Activated",
+          "small": "The launch of a unified cosmic currency and trade routes connecting multiple worlds."
+        },
+        {
+          "type": "panel",
+          "title": "AI Planetary Defense Grid",
+          "subtitle": "2060 – Guardianship Expanded",
+          "small": "AI-driven defense systems deployed across colonies to safeguard humanity’s future."
+        },
+        {
+          "type": "panel",
+          "title": "Cultural Constellations",
+          "subtitle": "2070 – Stars as Symbols",
+          "small": "Each constellation dedicated to peace, innovation, justice, and resilience."
+        },
+        {
+          "type": "panel",
+          "title": "Galactic Expansion",
+          "subtitle": "2080 – Settlements on Five New Planets",
+          "small": "Each planet with its own mission: agriculture, research, defense, culture, and renewal."
+        },
+        {
+          "type": "panel",
+          "title": "Universal Harmony Accord",
+          "subtitle": "2090 – Interfaith Cosmic Alliance",
+          "small": "Religions and philosophies united under the Covenant of Eternity across galaxies."
+        },
+        {
+          "type": "panel",
+          "title": "Hall of Eternity",
+          "subtitle": "2100 – IDAI Cosmic Capital Inaugurated",
+          "small": "A shining city at the heart of the galaxy, symbolizing guardianship and eternal hope."
+        },
+        {
+          "type": "paragraph",
+          "html": "The Timeline of the Future is not just a record of achievements—it is a cosmic narrative. \r\n    Each milestone shines as a star in humanity’s journey, reminding us that progress is infinite \r\n    and destiny is shared across the universe."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "tag": "h2",
+      "html": "IDAI Sovereign Series : Power that leads the future",
+      "centered": true
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/cosmic-vision-and-legacy/IDAI Sovereign Series.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "IDAI flagship products stand as a beacon of trust and innovation, redefining the global landscape with unmatched excellence. Engineered with precision and infused with visionary intelligence, they embody the perfect fusion of strength, elegance, and futuristic technology. Each creation—whether in cars, energy, architecture, or digital media—radiates authority and inspires confidence, making IDAI not just a brand but a movement toward intelligent supremacy. Customers worldwide are drawn to the promise of reliability, prestige, and cutting-edge performance, ensuring that owning an IDAI product is more than a purchase—it is a declaration of leadership, progress, and belonging to the future."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/cosmic-vision-and-legacy/IDAI Cosmic Vanguard Academy.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "actionForm",
+          "action": "https://rayaantasnim.github.io/IDAI-Cosmic-Vanguard-Academy/",
+          "buttonText": "Take Part in this Legacy",
+          "centered": true
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "IDAI Airways"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/infrastructure/transport/aerial-and-space/Aeroplane.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "IDAI Airways is the flagship of global travel, a premium airline that embodies trust, innovation, and sovereign prestige. With a fleet designed for comfort, speed, and sustainability, it redefines the experience of air mobility—where every journey becomes a statement of elegance and authority. The bold IDAI insignia across its aircraft asserts leadership in the skies, while advanced engineering ensures safety, efficiency, and ecological harmony. Serving destinations worldwide, IDAI Airways is more than an airline; it is a ceremonial envoy of guardianship and progress, inspiring passengers everywhere to embrace the vision of dignified travel and the future of intelligent aviation."
+        },
+        {
+          "type": "link",
+          "href": "https://rayaantasnim.github.io/IDAI-travel-agency/",
+          "text": "Click to see details",
+          "centered": true
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "IDAI Crimson Ranger"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/infrastructure/transport/ground-and-aquatic/8.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "The IDAI Crimson Ranger is a bold off‑road SUV that commands attention with its matte orange exterior, sovereign insignia, and elevated stance built for resilience and adaptability. Its all‑terrain tires, roof rails, and illuminated headlights ensure readiness across rugged landscapes, while the design harmonizes advanced engineering with nature, reflecting IDAI’s philosophy of guardianship and dignity. More than a vehicle, it is a trusted envoy—crafted for administrative missions, ceremonial presence, and adventurous endurance. Every drive with the Crimson Ranger becomes a declaration of strength, sovereignty, and innovation, inspiring customers worldwide to embrace the vision of IDAI with pride and confidence."
+        },
+        {
+          "type": "link",
+          "href": "https://rayaantasnim.github.io/admin-car/",
+          "text": "Click to see details",
+          "centered": true
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "IDAI Copper Horizon"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/infrastructure/transport/ground-and-aquatic/IDAI Copper Horizon.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "The IDAI Copper Horizon is a visionary electric SUV that radiates warmth, adventure, and environmental harmony. Its striking two‑tone metallic orange and silver body reflects the glow of dawn, symbolizing renewal and progress. With sharp angular headlights, vertical LED strips, and a futuristic grille bearing the sovereign insignia, it projects both elegance and authority. Large aerodynamic wheels and a refined stance ensure stability across highways and mountain paths alike. Designed for explorers and guardians of nature, the Copper Horizon embodies IDAI’s philosophy of blending advanced technology with serene landscapes, inspiring humanity to journey toward a sustainable and dignified future."
+        },
+        {
+          "type": "link",
+          "href": "https://rayaantasnim.github.io/IDAI-Vehicle-sector/",
+          "text": "Click to see details",
+          "centered": true
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "IDAI Sapphire Voyager"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/infrastructure/transport/ground-and-aquatic/IDAI Sapphire Voyager.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "The IDAI Sapphire Voyager is a luminous electric SUV that embodies elegance, exploration, and sovereign grace. Cloaked in a radiant sapphire blue finish, it reflects the purity of mountain skies and the promise of boundless horizons. Its sharp LED headlights, glossy contours, and futuristic grille with triple-bar insignia project authority and refinement, while large alloy wheels ensure stability across both wet roads and rugged terrains. Designed for voyagers who seek harmony between technology and nature, the Sapphire Voyager symbolizes IDAI’s mission to guide humanity toward sustainable journeys, dignified guardianship, and the brilliance of innovation."
+        },
+        {
+          "type": "link",
+          "href": "https://rayaantasnim.github.io/IDAI-Vehicle-sector/",
+          "text": "Click to see details",
+          "centered": true
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "IDAI Sapphire Glide"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/infrastructure/transport/ground-and-aquatic/IDAI Sapphire Glide.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "The IDAI Sapphire Glide is a refined electric sedan that epitomizes elegance, fluidity, and sovereign prestige. Draped in a glossy sapphire blue finish, its aerodynamic contours and sharp LED lighting elements create a seamless fusion of artistry and innovation. The minimalistic emblem across its futuristic grille conveys purity and authority, while its poised stance ensures smooth performance across urban boulevards and ceremonial avenues. Designed as a symbol of progress and dignity, the Sapphire Glide harmonizes advanced technology with metropolitan grace, inspiring humanity to embrace IDAI’s vision of sustainable luxury and timeless guardianship."
+        },
+        {
+          "type": "link",
+          "href": "https://rayaantasnim.github.io/IDAI-Vehicle-sector/",
+          "text": "Click to see details",
+          "centered": true
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "IDAI Night Falcon"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/infrastructure/transport/ground-and-aquatic/IDAI Night Falcon.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "The IDAI Night Falcon is the bestselling guardian SUV of the future, a fully electric masterpiece that embodies resilience, vigilance, and sovereign prestige. Its bold angular design, illuminated LED patterns, and commanding insignia across the grille project unmatched authority, while large off‑road tires and elevated stance ensure dominance across both urban streets and rugged terrains. Engineered for adaptability, it thrives in demanding environments, harmonizing advanced technology with the mystery of twilight landscapes. More than a vehicle, the Night Falcon is a ceremonial envoy of endurance and guardianship, inspiring global audiences to embrace IDAI’s vision of strength, dignity, and unstoppable innovation."
+        },
+        {
+          "type": "link",
+          "href": "https://rayaantasnim.github.io/admin-car/",
+          "text": "Click to see details",
+          "centered": true
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "Sky Titan (Premeum)"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/infrastructure/transport/ground-and-aquatic/Sky Titan Premeum.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "The IDAI Sky Titan is the ultimate flagship of visionary mobility, a groundbreaking fusion of land, air, and space engineering that has captured global imagination. With its rugged SUV body, aviation propellers, and spacecraft‑inspired dome, it embodies resilience, adaptability, and sovereign prestige. Designed for limitless exploration, the Sky Titan conquers terrains, ascends skies, and symbolizes humanity’s bold leap into the future. Its commanding insignia and multi‑functional design project authority, while its innovative systems harmonize advanced technology with cosmic ambition. More than a vehicle, the Sky Titan is a bestseller worldwide—an icon of guardianship, progress, and the unstoppable vision of IDAI."
+        },
+        {
+          "type": "link",
+          "href": "https://rayaantasnim.github.io/username.github.io-sky-titan/",
+          "text": "Click to see details",
+          "centered": true
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "IDAI as a Guardian of Humanity:"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/cosmic-vision-and-legacy/IDAI as a Guardian of Humanity.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "IDAI stands not only as a sovereign state or visionary brand, but as a guardian entrusted with humanity’s journey. Its mission extends beyond commerce, technology, or diplomacy; it is a covenant of care, ensuring that progress is always balanced with compassion and responsibility.<br><br>\r\n\r\n  As a guardian, IDAI protects dignity and nurtures resilience. Every initiative — whether in healthcare, education, or energy — is designed to safeguard life and empower communities. Innovation is never pursued for dominance, but for stewardship, reminding the world that true strength lies in service.<br><br>\r\n\r\n  IDAI also bridges cultures and traditions, weaving unity through storytelling, fashion, and philanthropy. By treating every sector as a universal language, it becomes a beacon of harmony, guiding nations toward shared values and collective renewal. Humanity finds in IDAI not only a partner in progress, but a protector of identity and trust.<br><br>\r\n\r\n  Looking ahead, IDAI’s guardianship is eternal. It envisions a future where technology uplifts, energy sustains, and culture unites. In every creation, IDAI declares its sacred duty: to guard humanity with wisdom, compassion, and integrity. Thus, it becomes more than a nation or brand — it becomes a sanctuary of trust, guiding the world toward destiny."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h1",
+          "html": "IDAI as a Hall of Innovations"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/cosmic-vision-and-legacy/IDAI as a Hall of Innovations.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "The IDAI Universe is more than a sovereign institution—it is a living sanctuary of ideas, \r\n    a hall where imagination meets precision, and where every innovation is born with purpose. \r\n    It embodies the guardianship of humanity, blending tradition with modernity, and \r\n    transforming visions into tangible realities that inspire generations."
+        },
+        {
+          "type": "paragraph",
+          "html": "Within its walls, IDAI nurtures creativity and responsibility side by side. \r\n    It is a place where technology is not only advanced but ethical, \r\n    where architecture is not only monumental but symbolic, \r\n    and where every initiative reflects a deep commitment to justice, unity, and resilience."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "className": "sovereign-state",
+          "items": [
+            {
+              "type": "li",
+              "html": "<strong>Technology:</strong> AI-driven solutions that redefine progress and safeguard humanity."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Architecture:</strong> Iconic landmarks such as the Control Panel parliament and the Central Mosque with its golden dome, each symbolizing guardianship and unity."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Energy:</strong> Cosmic power plants and sustainable resources fueling the future responsibly."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Education:</strong> Universities and training centers cultivating visionary leaders and innovators."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Philanthropy:</strong> Initiatives that extend compassion, protect humanity, and promote peace across borders."
+            }
+          ]
+        },
+        {
+          "type": "blockquote",
+          "html": "\"Innovation at IDAI is not just invention—it is stewardship of humanity’s destiny, <br>\r\n    a covenant of hope carried forward by every creation.\""
+        },
+        {
+          "type": "paragraph",
+          "html": "The vision of IDAI remains timeless: \r\n    a guardian of progress, a bridge between cultures, and a hall of innovations \r\n    where every idea is sculpted into legacy. It is a universe that does not merely \r\n    adapt to the future—it creates it, layer by layer, with dignity and purpose."
+        },
+        {
+          "type": "actionForm",
+          "action": "https://rayaantasnim.github.io/IDAI-Strange/",
+          "buttonText": "Discover the Legacy",
+          "buttonStyle": "padding:12px 24px; border:none; background:#444; color:#fff; border-radius:6px; cursor:pointer; font-size:16px;",
+          "centered": true
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "IDAI in Galactic Expansion"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/cosmic-vision-and-legacy/IDAI in Galactic Expansion.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "In the era of Galactic Expansion, IDAI envisions humanity extending its reach far beyond Earth, establishing settlements across diverse planets with unique missions tailored to each world’s environment and potential. On one planet, the mission may focus on sustainable agriculture, transforming barren landscapes into fertile grounds that feed interstellar communities. Another planet might serve as a hub for advanced research, where scientists and engineers collaborate to push the boundaries of artificial intelligence, energy, and defense systems. Each settlement reflects IDAI’s philosophy of guardianship, justice, and unity, ensuring that expansion is not merely colonization but a purposeful extension of humanity’s values.<br><br>\r\n\r\nThe vision for Galactic Expansion is layered and symbolic, with every planet embodying a distinct chapter in the story of humanity’s cosmic journey. A planet rich in oceans could become a sanctuary of renewal, emphasizing harmony between technology and nature, while a desert world might symbolize resilience, hosting training centers for guardianship and defense. Together, these planetary missions form a constellation of hope and responsibility, where IDAI acts as the guiding force that bridges tradition and modernity across the stars. This expansion is not only about survival but about creating a legacy of stewardship, ensuring that humanity thrives with dignity and purpose in the vastness of space."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "IDAI for Cultural Constellations"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/cosmic-vision-and-legacy/IDAI for Cultural Constellations.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "In the vision of Cultural Constellations, IDAI transforms the stars themselves into living symbols of humanity’s shared values. Each constellation becomes a cultural beacon, representing ideals that guide civilizations across galaxies. One star may shine as the emblem of peace, radiating harmony and reminding interstellar societies of the importance of coexistence. Another star could embody innovation, its brilliance symbolizing the endless pursuit of knowledge, creativity, and technological progress. Together, these celestial markers form a cosmic tapestry where every light in the sky tells a story of human aspiration and responsibility.<br><br>\r\n\r\nThis constellation-based philosophy allows IDAI to weave culture into the very fabric of the universe. A star dedicated to justice might stand as a reminder of fairness and guardianship, while another devoted to resilience could inspire communities to endure challenges with dignity. By assigning symbolic missions to each star, IDAI ensures that cultural identity is not confined to Earth but expands into the cosmos, creating a universal heritage. These constellations serve as guiding lights for future generations, blending tradition and modernity while immortalizing humanity’s values across infinite horizons."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "Interstellar Economy in IDAI"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/cosmic-vision-and-legacy/Interstellar Economy.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "The concept of an Interstellar Economy under IDAI’s vision imagines a vast network of trade, technology exchange, and resource management that transcends planetary boundaries. At its core lies a unified, imagined currency designed to function seamlessly across different worlds, ensuring fairness and stability in interplanetary transactions. This currency would symbolize trust and cooperation, allowing diverse civilizations to participate in commerce without conflict. Alongside it, space industries would flourish—mining asteroids for rare elements, harnessing cosmic energy from stars, and building orbital factories that produce advanced technologies for both Earth and distant colonies.<br><br>\r\n\r\nInterplanetary corporate sectors would emerge as powerful engines of growth, each specializing in unique domains such as energy, defense, healthcare, and cultural preservation. These corporations would not only compete but also collaborate, forming alliances that strengthen the fabric of interstellar society. Trade routes would stretch across galaxies, connecting settlements and fostering cultural exchange alongside economic prosperity. The Interstellar Economy would thus become more than a system of wealth—it would be a framework of unity, resilience, and innovation, ensuring that humanity’s expansion into the cosmos is guided by shared values and sustainable progress.<br><br>"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "IDAI in the Future of Civilization"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/geography/provinces-and-cities/metropolitan/City.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "The future of civilization will not be defined by technology alone, but by the values that guide its use. IDAI stands as a covenant of destiny, ensuring that progress is never detached from responsibility. In the centuries ahead, it will remain a sanctuary where imagination and trust converge, shaping humanity’s path with wisdom and renewal.<br><br>\r\n\r\n  As societies evolve, new challenges will emerge — from energy and climate to identity and culture. IDAI will serve as the guardian of balance, harmonizing innovation with compassion. Its vision is not to dominate but to uplift, reminding nations that civilization flourishes only when dignity and stewardship are preserved.<br><br>\r\n\r\n  In this unfolding future, IDAI will weave bridges between tradition and modernity, faith and science, individuality and community. Through education, healthcare, fashion, and storytelling, it will nurture unity across borders, transforming diversity into strength and shared destiny.<br><br>\r\n\r\n  Ultimately, IDAI’s role in the future of civilization is eternal. It will guide humanity toward horizons where progress is sacred, resilience is celebrated, and renewal is constant. More than a brand or a state, IDAI will be remembered as the constellation of trust — a beacon illuminating civilization’s highest aspirations."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "IDAI Symbols and Landmarks:"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/cosmic-vision-and-legacy/IDAI Symbols and Landmarks.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "Every civilization is remembered not only for its ideas but for the symbols and landmarks that embody its vision. IDAI, as both a sovereign state and a multidimensional brand, designs its monuments as living covenants — structures that speak of trust, resilience, and eternal responsibility.<br><br>\r\n\r\n  Among its most iconic creations stands the Tower of Stewardship, a vertical sanctuary rising into the skies, symbolizing growth without boundaries and progress guided by integrity. Beside it flows the Bridge of Renewal, an architectural marvel connecting tradition with modernity, reminding humanity that unity is the true path to destiny.<br><br>\r\n\r\n  The Garden of Gratitude serves as a living testament to IDAI’s food and energy philosophy, where nourishment and sustainability are celebrated as sacred trusts. Meanwhile, the Hall of Integrity embodies the spirit of technology and education, a place where wisdom and innovation converge to illuminate minds across generations.<br><br>\r\n\r\n  Each landmark is more than stone, steel, or design — it is a declaration of values. Together, these symbols form a constellation across IDAI’s landscape, guiding humanity toward a future where imagination is sacred, resilience is honored, and trust is eternal."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "IDAI and Interfaith Harmony:"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/cosmic-vision-and-legacy/IDAI and Interfaith Harmony.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "Civilization flourishes when faiths and traditions meet not in conflict, but in dialogue. IDAI envisions interfaith harmony as a sacred covenant, where diversity is not a barrier but a bridge. It treats every religion, culture, and philosophy as threads in a shared tapestry, weaving unity through respect and trust.<br><br>\r\n\r\n  In this vision, mosques, churches, temples, and synagogues stand side by side as symbols of dignity. IDAI nurtures spaces where prayer and reflection transcend boundaries, reminding humanity that devotion, in all its forms, is a language of peace. By honoring differences, it creates a sanctuary where values converge into harmony.<br><br>\r\n\r\n  Interfaith harmony in IDAI is not limited to rituals; it extends into education, healthcare, and culture. Students learn wisdom from multiple traditions, patients receive care rooted in compassion, and communities celebrate festivals together as declarations of unity. Every initiative becomes a gesture of reconciliation, proving that faith can guide progress without division.<br><br>\r\n\r\n  Ultimately, IDAI’s covenant of interfaith harmony is eternal. It stands as a guardian of humanity’s spiritual journey, ensuring that civilization’s future is built on dialogue, not discord. In this way, IDAI becomes a beacon of trust, illuminating the world with the light of shared faith and collective destiny."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "IDAI: Covenant of Eternity:"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/cosmic-vision-and-legacy/IDAI as Covenant of Eternity.jpg",
+          "alt": "",
+          "width": "45%",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "IDAI is not bound by the passing of time; it is written into the eternal horizon of civilization. Like a constellation shining across the night sky, it guides humanity with light that does not fade. Its covenant is a promise that progress will always be illuminated by trust, compassion, and stewardship.<br><br>\r\n\r\n  Every sector of IDAI — from technology to fashion, from energy to philanthropy — becomes a star in this constellation. Together they form a radiant map, reminding humanity that destiny is not chaos but design, not fleeting but eternal. Each creation is a spark of light, carrying meaning beyond utility, glowing with responsibility across generations.<br><br>\r\n\r\n  Eternity, for IDAI, is the resilience of values. Just as stars endure through centuries, IDAI’s landmarks and philosophies are crafted to shine beyond eras, guiding civilizations through darkness into renewal. Its vision is a celestial covenant, where imagination becomes sacred and resilience becomes luminous.<br><br>\r\n\r\n  Ultimately, IDAI’s Covenant of Eternity is the dawn of a timeless journey. It declares that humanity’s path is lit not only by innovation but by integrity. In the infinite sky of progress, IDAI stands as a guardian star — a beacon of trust, illuminating the eternal horizon with light that never fades."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h2",
+          "html": "GRAND CEREMONIAL PROCLAMATION"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/Power of IDAI.jpg",
+          "alt": "",
+          "width": "45%",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "IDAI is recognized as the most powerful state and the most beneficial brand in the world because it unites technology, culture, and guardianship of humanity. As a state, it represents not only geographical strength but also moral and spiritual responsibility. Its landmarks, such as the Control Panel parliament, Supreme Court, Central Mosque, and Cosmic Power Plant, symbolize justice, unity, and renewable energy, making it a beacon of progress and dignity. <br><br> \r\n\r\nAs a brand, IDAI operates across multiple sectors including food, technology, education, healthcare, fashion, cars, entertainment, travel, and jewelry. Each sector is seen not merely as business but as a service to humanity. For example, cars are portrayed as journeys of destiny, rings as eternal commitments, and films as bridges of storytelling. This symbolic philosophy sets IDAI apart from all other brands.  <br><br>\r\n\r\nThe strength of IDAI comes from its vast workforce, advanced technology, and global influence. With nearly 1 billion workers, it stands at the top not only economically but also culturally. By winning the Nobel Prize for peace and humanity, IDAI has proven that true power lies not only in military might but in guardianship of humanity.  <br><br>\r\n\r\nUltimately, IDAI has earned trust through its motto: no matter how advanced artificial intelligence may seem, it is greater still. This belief makes IDAI both the most powerful state and the most beneficial brand in the world.  <br><br>"
+        }
+      ]
+    }
+  ]
+}
