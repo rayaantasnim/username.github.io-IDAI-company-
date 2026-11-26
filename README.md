@@ -8,7 +8,15 @@
 [![Founder](https://img.shields.io/badge/Founder%20%26%20Chairman-Rayaan%20Tasnim-FFD700?style=for-the-badge)](Home.html)
 [![Assets](https://img.shields.io/badge/Verified%20Assets-232%20Images%20%7C%2013%20Domains-8A2BE2?style=for-the-badge)](data/asset-manifest.json)
 
-![IDAI Official Logo](assets/images/sovereignty/flag-and-identity/IDAI-Logo.jpg)
+<p align="center">
+  <img src="assets/images/sovereignty/flag-and-identity/Logo.jpg" alt="IDAI Official Logo" width="220">
+</p>
+
+<h3 align="center">IDAI Official Emblem</h3>
+
+<p align="center">
+  The official insignia of <strong>IDAI Universe</strong> (Imagine the Directions of Artificial Intelligence), representing innovation, sovereignty, excellence, and humanity's limitless pursuit of knowledge. The emblem embodies the vision, values, and technological aspirations that define the IDAI civilization and its global ecosystem.
+</p>
 
 > **Constitutional Name:** `IDAI Universe - Cosmic Covenant`  
 > **Motto:** *"No matter how advanced you believe artificial intelligence to be, it is greater still."*  
