@@ -5,7 +5,7 @@
 
 [![Sovereign Status](https://img.shields.io/badge/Sovereign%20State-IDAI%20Universe-FF8C00?style=for-the-badge&logo=globe&logoColor=white)](https://rayaantasnim.github.io/username.github.io-IDAI-company-/)
 [![Territory](https://img.shields.io/badge/Territory-1%2C42%2C00%2C000%20sq%20km%20%7C%20Antarctica-006400?style=for-the-badge)](city.html)
-[![Architecture](https://img.shields.io/badge/Architecture-100%25%20JSON%20%26%20Vanilla%20JS%20DOM-1A6BED?style=for-the-badge&logo=javascript&logoColor=F7DF1E)](js/app.js)
+[![Architecture](https://img.shields.io/badge/Architecture-100%25%20JSON%20%26%20Vanilla%20JS%20DOM-1A6BED?style=for-the-badge&logo=javascript&logoColor=F7DF1E)](js/engine.js)
 [![Founder](https://img.shields.io/badge/Founder%20%26%20Chairman-Rayaan%20Tasnim-FFD700?style=for-the-badge)](Home.html)
 [![Assets](https://img.shields.io/badge/Verified%20Assets-232%20Images%20%7C%2013%20Domains-8A2BE2?style=for-the-badge)](data/asset-manifest.json)
 
@@ -48,9 +48,9 @@
 
 This repository operates as a **strictly decoupled, data-driven static web ecosystem**:
 
-1. **Zero Hardcoded Body Content:** Every HTML document (`index.html`, `Intro.html`, `opening.html`, `Home.html`, `city.html`, `monuments.html`, `Garden.html`, `Transportation System.html`, `vehicle.html`, `fleet.html`, `sectors.html`, `flagships.html`) contains only SEO/Open Graph/Twitter/Schema.org metadata, stylesheet links, empty receiver placeholders (`#app-navbar`, `#main-content-receiver`, `#app-footer`), and modular `<script type="module">` entrypoints.
-2. **Modular JSON Knowledge Base (`data/*.json`):** 100% of narrative prose, institutional profiles, timelines, citizen voices, external portal forms, navigation links, and deeply nested asset paths are stored cleanly in `data/`.
-3. **Vanilla JS DOM Engine (`js/app.js` + `js/render-*.js`):** Dynamically fetches structured JSON payloads, safely encodes asset URIs containing spaces or special characters (`encodeURI()`), sanitizes inline formatting tags via `DOMParser`, and hydrates each page identically while preserving all original CSS rules and cosmic animations.
+1. **Zero Hardcoded Body Content:** Every HTML document (`index.html`, `Intro.html`, `opening.html`, `Home.html`, `city.html`, `monuments.html`, `Garden.html`, `Transportation System.html`, `vehicle.html`, `fleet.html`, `sectors.html`, `flagships.html`) contains only SEO/Open Graph/Twitter/Schema.org metadata, stylesheet links, `<body data-page="...">` with strictly empty receiver placeholders (`#nav-receiver`, `#content-receiver`, `#footer-receiver`), and `<script src="js/engine.js" defer></script>`.
+2. **Modular JSON Knowledge Base (`data/*.json`):** 100% of narrative prose, institutional profiles, timelines, citizen voices, external portal forms, navigation links, and deeply nested asset paths are stored cleanly in `data/site.json` and `data/<page>.json`.
+3. **Unified Vanilla JS DOM Engine (`js/engine.js`):** Reads `document.body.dataset.page`, dynamically fetches `data/site.json` and `data/<page>.json`, safely encodes asset URIs containing spaces or special characters (`encodeURI()`), sanitizes inline formatting tags via `DOMParser`, and hydrates each page identically while preserving all original CSS rules and cosmic animations.
 4. **Automated 1-to-1 Asset Governance (`organize_assets.py` & `organize_assets.sh`):** All **232 images**, **audio (`Song.mp3`)**, and **stylesheets** are mapped 1-to-1 inside `data/asset-manifest.json` and organized cleanly into domain-specific nested hierarchies.
 
 ### Running Asset Organization & Local Server
@@ -72,18 +72,18 @@ npm start
 
 ```text
 username.github.io-IDAI-company-/
-├── index.html                          # Entry Gateway (SEO/OG/Twitter + #intro-receiver)
-├── Intro.html                          # 3D Starfield Sequence (#intro-receiver -> js/render-intro.js)
-├── opening.html                        # Cosmic Covenant Loader (#opening-receiver -> js/render-opening.js)
-├── Home.html                           # Sovereign Home Portal (#app-navbar, #main-content-receiver, #app-footer)
-├── city.html                           # 20 Provincial Divisions (js/render-cities.js -> data/cities.json)
-├── monuments.html                      # National Infrastructure & Governance (js/render-infrastructure.js)
-├── Garden.html                         # Natural Sanctuaries & Eco-Zones (js/render-garden.js -> data/garden.json)
-├── Transportation System.html          # High-Speed Pathways (js/render-transport.js -> data/transport.json)
-├── vehicle.html                        # Unique Mobility Vehicles (js/render-vehicle.js -> data/vehicle.json)
-├── fleet.html                          # Government & Escort Fleets (js/render-fleet.js -> data/fleet.json)
-├── sectors.html                        # 15 Global Business Sectors (js/render-sectors.js -> data/sectors.json)
-├── flagships.html                      # Flagships, Currency & Timelines (js/render-flagships.js)
+├── index.html                          # Entry Gateway (data-page="index" + SEO/OG/Twitter)
+├── Intro.html                          # 3D Starfield Sequence (data-page="intro")
+├── opening.html                        # Cosmic Covenant Loader (data-page="opening")
+├── Home.html                           # Sovereign Home Portal (data-page="home")
+├── city.html                           # 20 Provincial Divisions (data-page="city")
+├── monuments.html                      # National Infrastructure & Governance (data-page="monuments")
+├── Garden.html                         # Natural Sanctuaries & Eco-Zones (data-page="garden")
+├── Transportation System.html          # High-Speed Pathways (data-page="transport")
+├── vehicle.html                        # Unique Mobility Vehicles (data-page="vehicle")
+├── fleet.html                          # Government & Escort Fleets (data-page="fleet")
+├── sectors.html                        # 15 Global Business Sectors (data-page="sectors")
+├── flagships.html                      # Flagships, Currency & Timelines (data-page="flagships")
 ├── googlef88d19b67a8f9099.html         # Google Search Console Verification File
 ├── sitemap.xml                         # XML Sitemap for Search Crawlers
 ├── root.txt                            # Crawler Directives
@@ -104,13 +104,13 @@ username.github.io-IDAI-company-/
 │
 ├── data/                               # 100% Structured JSON Data Payloads
 │   ├── asset-manifest.json             # 1-to-1 Audit Map of All 232 Images + Audio + CSS
-│   ├── site-config.json                # Centralized Navigation, Footer & Sub-Nav Config
-│   ├── intro.json                      # 3D Starfield Sequence Copy & Timings
+│   ├── site.json                       # Centralized Navigation, Pages, Footer & Sub-Nav Config
+│   ├── index.json                      # Entry 3D Starfield Sequence Copy & Timings
+│   ├── intro.json                      # Intro 3D Starfield Sequence Copy & Timings
 │   ├── opening.json                    # Cosmic Covenant Loader Copy & Assets
 │   ├── home.json                       # Home Portal Anthem, Oath, Citizen Voices & Events
-│   ├── cities.json                     # Provincial Profiles & Capitals
-│   ├── infrastructure.json             # National Landmarks, Statues & Architecture
-│   ├── governance.json                 # Command Halls, Diplomatic & Administrative Bodies
+│   ├── city.json                       # Provincial Profiles & Capitals
+│   ├── monuments.json                  # National Infrastructure, Monuments & Governance
 │   ├── garden.json                     # Natural Sanctuaries, Lakes, Valleys & Biosphere Domes
 │   ├── transport.json                  # Pathways, Skyways, Hyperloops & Quantum Gateways
 │   ├── vehicle.json                    # Sky Titan, Heli-Vehicles & Specialized Mobility
@@ -118,19 +118,8 @@ username.github.io-IDAI-company-/
 │   ├── sectors.json                    # 15 Industrial & Commercial Sectors
 │   └── flagships.json                  # Flag, Al-Amanah Note, Time Capsule & Sovereign Series
 │
-├── js/                                 # Vanilla JavaScript ES Module DOM Renderers
-│   ├── app.js                          # Core Fetcher, URI Encoder, Safe Formatter & Block Engine
-│   ├── render-opening.js               # Opening Starburst & Loader Initializer
-│   ├── render-intro.js                 # 3D Canvas Starfield & Supernova Renderer
-│   ├── render-home.js                  # Home Hydration, Ambient Audio & Neon Heading Cycler
-│   ├── render-cities.js                # Provinces DOM Renderer
-│   ├── render-infrastructure.js        # Infrastructure & Governance DOM Renderer
-│   ├── render-garden.js                # Eco-Zones & Sanctuaries DOM Renderer
-│   ├── render-transport.js             # Sovereign Mobility Pathways DOM Renderer
-│   ├── render-vehicle.js               # Unique Vehicles DOM Renderer
-│   ├── render-fleet.js                 # Escort Fleets DOM Renderer
-│   ├── render-sectors.js               # Business Sectors DOM Renderer
-│   └── render-flagships.js             # Flagships, Currency & Timelines DOM Renderer
+├── js/
+│   └── engine.js                       # Unified Vanilla JS DOM Engine (site.json + <page>.json)
 │
 └── assets/                             # Deeply Nested Domain-Specific Media Hierarchy
     ├── audio/
