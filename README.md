@@ -1,6 +1,5 @@
-<div align="center">
-
 # 🌐 IDAI Universe — Cosmic Covenant
+
 ### *Imagine the Directions of Artificial Intelligence*
 
 [![Sovereign Status](https://img.shields.io/badge/Sovereign%20State-IDAI%20Universe-FF8C00?style=for-the-badge)](https://rayaantasnim.github.io/username.github.io-IDAI-company-/)
@@ -9,15 +8,11 @@
 [![Founder](https://img.shields.io/badge/Founder%20%26%20Chairman-Rayaan%20Tasnim-FFD700?style=for-the-badge)](Home.html)
 [![Assets](https://img.shields.io/badge/Verified%20Assets-232%20Images%20%7C%2013%20Domains-8A2BE2?style=for-the-badge)](data/asset-manifest.json)
 
-<br>
-
-<img src="assets/images/sovereignty/flag-and-identity/IDAI-Logo.jpg" alt="IDAI Official Logo" width="420" />
+![IDAI Official Logo](assets/images/sovereignty/flag-and-identity/IDAI-Logo.jpg)
 
 > **Constitutional Name:** `IDAI Universe - Cosmic Covenant`  
 > **Motto:** *"No matter how advanced you believe artificial intelligence to be, it is greater still."*  
 > **Slogan:** *Inspiring Trust Through Innovation*
-
-</div>
 
 ---
 
@@ -25,22 +20,20 @@
 
 **IDAI** (*Imagine the Directions of Artificial Intelligence*) is both a constitutional sovereign state located across **1,42,00,000 square kilometers in Antarctica** and a multidimensional global brand founded by **Rayaan Tasnim** (*Red Marshal*, MIT graduate & former Senior Scientist at NASA JPL). Thriving with a workforce of nearly **1 billion citizens** organized across **20 specialized provinces** and **15+ flagship industries**, IDAI unites futuristic engineering, ecological stewardship, interfaith harmony, and moral governance.
 
-<div align="center">
-  <img src="assets/images/geography/provinces-and-cities/metropolitan/Full%20City%20View.png" alt="IDAI Sovereign Skyline Panorama" width="48%" />
-  <img src="assets/images/sovereignty/flag-and-identity/Flag.jpg" alt="National Flag of IDAI" width="48%" />
-</div>
+| IDAI Sovereign Skyline Panorama | National Flag of IDAI |
+| :---: | :---: |
+| ![IDAI Sovereign Skyline Panorama](assets/images/geography/provinces-and-cities/metropolitan/Full%20City%20View.png) | ![National Flag of IDAI](assets/images/sovereignty/flag-and-identity/Flag.jpg) |
 
 ### Core Pillars of the IDAI Universe
 - **Sovereignty & Symbols (`flagships.html`):** The **National Flag of IDAI**, the **Al-Amanah (الأمانة)** sovereign currency, the **IDAI Time Capsule**, the **Timeline of the Future (2040–2100)**, and the **Sovereign Series**.
 - **Provinces & Metropolitan Engineering (`city.html`, `monuments.html`):** Centered around **Nova Prime**, spanning **Agra** (food security), **Nexus** (quantum AI & science), **Athena** (academia), **Medica** (healthcare), **Aegis** (defense), **Eden** (natural sanctuary), and coastal/alpine provinces.
 - **Natural Sanctuaries & Eco-Zones (`Garden.html`):** Biosphere sanctuaries including *Garden of Gratitude*, *Bloom of Hope*, *IDAI Coral Kingdom*, *IDAI Celestial Sky Garden*, and *IDAI Glacial Crown Dome*.
-- **Sovereign Mobility Network (`Transportation System.html`, `vehicle.html`, `fleet.html`):** Hypersonic **Orbit Loops**, **Subterranean Hyperloops**, **Quantum Gateways**, **Aquatic Highways**, **Sky Titan**, **Strato Sports**, and the official executive & guardian escort fleets.
+- **Sovereign Mobility Network (`Transportation%20System.html`, `vehicle.html`, `fleet.html`):** Hypersonic **Orbit Loops**, **Subterranean Hyperloops**, **Quantum Gateways**, **Aquatic Highways**, **Sky Titan**, **Strato Sports**, and the official executive & guardian escort fleets.
 - **15 Business Sectors (`sectors.html`):** Automotive, Aerospace, Energy, Architecture, Healthcare, Education, Digital Media, Entertainment, Jewelry, Fashion, Denim, Food, Philanthropy, Sports, and Global Travel.
 
-<div align="center">
-  <img src="assets/images/sovereignty/flag-and-identity/Note.jpg" alt="Al-Amanah Official Currency of IDAI" width="45%" />
-  <img src="assets/images/sovereignty/flag-and-identity/Power%20of%20IDAI.jpg" alt="Grand Ceremonial Proclamation of IDAI" width="45%" />
-</div>
+| Al-Amanah Official Currency of IDAI | Grand Ceremonial Proclamation of IDAI |
+| :---: | :---: |
+| ![Al-Amanah Official Currency of IDAI](assets/images/sovereignty/flag-and-identity/Note.jpg) | ![Grand Ceremonial Proclamation of IDAI](assets/images/sovereignty/flag-and-identity/Power%20of%20IDAI.jpg) |
 
 ---
 
@@ -48,10 +41,10 @@
 
 This repository operates as a **strictly decoupled, data-driven static web ecosystem**:
 
-1. **Zero Hardcoded Body Content:** Every HTML document (`index.html`, `Intro.html`, `opening.html`, `Home.html`, `city.html`, `monuments.html`, `Garden.html`, `Transportation System.html`, `vehicle.html`, `fleet.html`, `sectors.html`, `flagships.html`) contains only SEO/Open Graph/Twitter/Schema.org metadata, stylesheet links, `<body data-page="...">` with strictly empty receiver placeholders (`#nav-receiver`, `#content-receiver`, `#footer-receiver`), and `<script src="js/engine.js" defer></script>`.
-2. **Modular JSON Knowledge Base (`data/*.json`):** 100% of narrative prose, institutional profiles, timelines, citizen voices, external portal forms, navigation links, and deeply nested asset paths are stored cleanly in `data/site.json` and `data/<page>.json`.
-3. **Unified Vanilla JS DOM Engine (`js/engine.js`):** Reads `document.body.dataset.page`, dynamically fetches `data/site.json` and `data/<page>.json`, safely encodes asset URIs containing spaces or special characters (`encodeURI()`), sanitizes inline formatting tags via `DOMParser`, and hydrates each page identically while preserving all original CSS rules and cosmic animations.
-4. **Automated 1-to-1 Asset Governance (`organize_assets.py` & `organize_assets.sh`):** All **232 images**, **audio (`Song.mp3`)**, and **stylesheets** are mapped 1-to-1 inside `data/asset-manifest.json` and organized cleanly into domain-specific nested hierarchies.
+1. **Zero Inline CSS or JS & Zero Hardcoded Body Content:** Every HTML document (`index.html`, `Intro.html`, `opening.html`, `Home.html`, `city.html`, `monuments.html`, `Garden.html`, `Transportation System.html`, `vehicle.html`, `fleet.html`, `sectors.html`, `flagships.html`) keeps full SEO metadata, Open Graph/Twitter cards, and Schema.org `<script type="application/ld+json">`, links external stylesheets (`css/style.css`, `css/responsive.css`, plus page stylesheets), and holds strictly empty placeholder containers (`<header id="nav-placeholder"></header>`, `<main id="app-placeholder"></main>`, `<footer id="footer-placeholder"></footer>`) hydrated by `<script src="js/components.js" defer></script>` and `<script src="js/engine.js" defer></script>`.
+2. **Modular JSON Knowledge Base (`data/*.json`):** 100% of narrative prose, institutional profiles, timelines, citizen voices, external portal forms, navigation links, and deeply nested asset paths live in `data/site.json` and `data/<page>.json`.
+3. **Unified Vanilla JS DOM Engine (`js/engine.js` & `js/components.js`):** Fetches `data/site.json` and `data/<page>.json`, safely encodes asset URIs containing spaces (`encodeURI()`), sanitizes inline formatting tags via `DOMParser`, and renders Navbar, Hero, Cards, Grids, Sequences, and Footer dynamically.
+4. **Automated 1-to-1 Asset Governance (`organize_assets.py` & `organize_assets.sh`):** All **232 images**, **audio (`Song.mp3`)**, and **stylesheets** are mapped 1-to-1 inside `data/asset-manifest.json` and organized into domain-specific nested hierarchies.
 
 ### Running Asset Organization & Local Server
 
@@ -72,7 +65,7 @@ npm start
 
 ```text
 username.github.io-IDAI-company-/
-├── index.html                          # Entry Gateway (data-page="index" + SEO/OG/Twitter)
+├── index.html                          # Entry Gateway (data-page="index" + SEO/OG/Twitter/JSON-LD)
 ├── Intro.html                          # 3D Starfield Sequence (data-page="intro")
 ├── opening.html                        # Cosmic Covenant Loader (data-page="opening")
 ├── Home.html                           # Sovereign Home Portal (data-page="home")
@@ -95,9 +88,10 @@ username.github.io-IDAI-company-/
 ├── README.md                           # Sovereign Architecture Documentation
 │
 ├── css/                                # Domain-Modular Stylesheets (Original CSS Preserved)
-│   ├── style.css                       # Global Design Tokens, Cards, Buttons & Responsive Grid
+│   ├── style.css                       # Global Design Tokens, Cards, Buttons & Layout Rules
+│   ├── responsive.css                  # Consolidated Mobile & Tablet Responsive Overrides
 │   ├── home.css                        # Home Page Banners, IDAI Intro & Quote Styling
-│   ├── subpages.css                    # Navbar, Footer, #para, .sp & Subpage Responsive Overrides
+│   ├── subpages.css                    # Navbar, Footer, #para, .sp & Subpage Rules
 │   ├── flagships.css                   # Time Capsule & Future Timeline Holographic Styles
 │   ├── intro.css                       # 3D Space Canvas & Light-Sweep Typography Styles
 │   └── opening.css                     # Nebula, Starburst, Supernova & Progress Bar Styles
@@ -118,8 +112,9 @@ username.github.io-IDAI-company-/
 │   ├── sectors.json                    # 15 Industrial & Commercial Sectors
 │   └── flagships.json                  # Flag, Al-Amanah Note, Time Capsule & Sovereign Series
 │
-├── js/
-│   └── engine.js                       # Unified Vanilla JS DOM Engine (site.json + <page>.json)
+├── js/                                 # External Vanilla JavaScript Architecture
+│   ├── components.js                   # Modular DOM Renderers (Navbar, Hero, Cards, Grids, Footer)
+│   └── engine.js                       # Dynamic JSON Loader, Sequences & Interactive Effects
 │
 └── assets/                             # Deeply Nested Domain-Specific Media Hierarchy
     ├── audio/
@@ -150,11 +145,7 @@ username.github.io-IDAI-company-/
 
 ---
 
-<div align="center">
-
 ### 🦁 *The Covenant of Eternity*
 
 **Founded & Directed by Rayaan Tasnim (*Red Marshal*)**  
 © **IDAI Universe — Imagine the Directions of Artificial Intelligence**. Inspiring Trust Through Innovation.
-
-</div>
