@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sovereign Mobility Network: High-Speed Pathways of IDAI</title>
+    <meta
+      name="description"
+      content="The sovereign high-speed transportation system of IDAI: bullet trains, hybrid vehicles, supercars, planes, and more."
+    />
+    <meta
+      name="keywords"
+      content="IDAI Transport, Bullet Train, Hybrid Vehicles, Supercars, Planes, Sovereign Transport"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      .para {
+        width: auto;
+        text-align: justify;
+        height: auto;
+        margin-left: 3px;
+        margin-right: 3px;
+        padding: 15px;
+        border: 1.5px solid #1a6bed;
+        border-radius: 10px;
+      }
+
+      .sp {
+        font-family: Algerian;
+      }
+
+      /* Navbar */
+      .navbar {
+        background: linear-gradient(90deg, #ffd700, #ff8c00);
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        margin: 0 !important;
+        padding: 5 !important; /* Bootstrap default padding override */
+      }
+
+      .navbar .container-fluid {
+        padding: 0 !important; /* container padding override */
+      }
+
+      .navbar-brand {
+        font-weight: bold;
+        color: #222 !important;
+        font-size: 16px;
+        margin: 0;
+        padding: 8px 12px;
+      }
+
+      .nav-link {
+        display: inline-block;
+        background-color: #fff;
+        color: #ff4500 !important;
+        font-weight: 600;
+        font-size: 13px;
+        padding: 6px 12px;
+        margin: 2px;
+        border-radius: 6px;
+        border: 1px solid #ff4500;
+        transition: all 0.3s ease;
+        text-decoration: none;
+      }
+
+      .nav-link:hover {
+        background-color: #ffd700;
+        color: #111 !important;
+        box-shadow: 0 0 12px #ff8c00;
+        transform: scale(1.05);
+      }
+
+      .special {
+        background-color: #42f5e3;
+      }
+
+      .special:hover {
+        background: #42f5e3;
+      }
+
+      /* Body padding so content doesn't hide under fixed navbar */
+      body {
+        padding-top: 60px;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: #fdfdfd;
+        color: #222;
+      }
+
+      /* Responsive */
+      @media (max-width: 1100px) {
+        .nav-link {
+          font-size: 14px;
+          padding: 8px;
+          width: 90%; /* বাটনগুলো বড় হয়ে যাওয়ার সমস্যা এড়াবে */
+          margin: 5px;
+        }
+        .navbar-brand {
+          font-size: 13px;
+        }
+      }
+
+      @media (max-width: 1000px) {
+        body {
+          margin-left: 3px !important;
+          margin-right: 3px !important;
+          margin-top: 30px !important;
+          padding: 0 !important;
+
+          h2 {
+            margin-top: 50px !important;
+          }
+        }
+
+        .section {
+          margin-left: 5px !important;
+          margin-right: 5px !important;
+          padding: 10px !important;
+          width: auto;
+        }
+
+        .navbar {
+          padding: 5px !important;
+          margin: 0 !important;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+        }
+
+        .navbar-brand {
+          font-size: 12px !important;
+          margin-left: 10px !important;
+        }
+
+        .nav-link {
+          font-size: 13px !important;
+          padding: 6px 10px !important;
+          margin: 3px 0 !important;
+          width: 100%;
+          display: block;
+        }
+
+        .min {
+          margin: 10px auto !important;
+          padding: 8px !important;
+          font-size: 12px !important;
+          width: auto;
+        }
+
+        img {
+          width: 95% !important;
+          margin: 5px auto !important;
+        }
+
+        .events {
+          margin: 5px !important;
+          padding: 12px !important;
+        }
+
+        .best-brand,
+        .sovereign-state,
+        .state-brand {
+          margin: 8px auto !important;
+          padding: 12px !important;
+          width: auto;
+        }
+
+        .explore-container {
+          flex-direction: column;
+          align-items: center;
+          gap: 10px;
+        }
+
+        .explore-btn {
+          width: 90% !important;
+          margin-bottom: 10px !important;
+          padding: 12px !important;
+          font-size: 14px !important;
+        }
+
+        footer {
+          padding: 8px !important;
+          font-size: 12px !important;
+        }
+      }
+
+      @media (max-width: 1000px) {
+        .section {
+          margin: 8px !important;
+          padding: 10px !important;
+          width: auto;
+        }
+
+        /* Nested section inside section */
+        .section .section {
+          margin: 5px !important;
+          padding: 8px !important;
+          width: auto;
+          background: #fff; /* nested section আলাদা বোঝানোর জন্য */
+          border: 1px solid #ddd; /* subtle border */
+          border-radius: 8px;
+        }
+
+        .section .section p {
+          font-size: 14px !important;
+          line-height: 1.6 !important;
+          margin: 5px 0 !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">🌐 Imagine the Directions of AI</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="Home.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="monuments.html">Infrastructure</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="city.html">Provinces</a>
+            </li>
+            <li class="nav-item">
+              <a href="Garden.html" class="nav-link">Eco-Zones</a>
+            </li>
+            <li class="nav-item">
+              <a href="Transportation System.html" class="nav-link special"
+                >Transport</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="sectors.html">Sectors</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="flagships.html">Flagships</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <h2>Sovereign Mobility Network: High-Speed Pathways of IDAI</h2>
+    <div class="section">
+      <center>
+        <img src="Sovereign Mobility Network.jpg" />
+      </center>
+      <br />
+
+      <p class="para">
+        The IDAI Transportation System is a visionary network that blends
+        futuristic engineering with ceremonial symbolism, designed to embody the
+        state’s philosophy of “Inspiring Trust Through Innovation.” At its core
+        is the Sky Titan Voyegar, a hybrid bus-helicopter that ensures versatile
+        mobility, carrying employees with dignity while offering aerial
+        capability and defensive safeguards. Complementing this is the IDAI
+        Bullet Train Station and Bullet Train, which symbolize speed, unity, and
+        progress, connecting major hubs with efficiency and pride. The IDAI
+        International Airport serves as a global gateway, marked by grandeur and
+        openness, while the IDAI Airways Aeroplane represents ambition and
+        freedom in the skies. Finally, the Administrative Fleet Bureau showcases
+        emblematic vehicles that project resilience, honor, and leadership.
+        Together, these elements form a Sovereign Mobility Network that is more
+        than transport—it is a ceremonial expression of guardianship,
+        innovation, and collective strength, ensuring every journey reflects the
+        dignity and futuristic vision of the IDAI state.
+      </p>
+    </div>
+
+    <div class="section">
+      <h3>IDAI National Transport Authority</h3>
+      <center>
+        <img src="National Transport Authority.jpg" width="45%" />
+      </center>
+      <br /><br />
+
+      <p>
+        The IDAI National Transport Authority represents the backbone of
+        mobility within the visionary state of IDAI Universe. Its headquarters,
+        a striking skyscraper complex, symbolizes both modernity and efficiency.
+        Designed with futuristic architecture, the building reflects the
+        nation’s commitment to blending technology with urban planning, ensuring
+        that transport infrastructure remains at the forefront of development.
+        <br /><br />
+
+        At its core, the Authority manages the coordination of all transport
+        systems—roads, railways, airways, and maritime routes. It ensures
+        seamless connectivity across the vast territory of IDAI Universe,
+        integrating advanced technologies such as AI-driven traffic control,
+        autonomous vehicles, and high-speed bullet trains. This holistic
+        approach allows citizens and industries to move efficiently while
+        reducing congestion and environmental impact. <br /><br />
+
+        The institution also plays a crucial role in policy-making and
+        regulation. It sets standards for safety, sustainability, and
+        innovation, ensuring that every mode of transport aligns with the
+        nation’s philosophy of guardianship and responsibility. By balancing
+        tradition with modernity, the Authority fosters harmony between
+        technological progress and cultural values. <br /><br />
+
+        Beyond its administrative duties, the National Transport Authority
+        serves as a symbol of unity and progress. Its presence in the cityscape
+        reflects IDAI’s vision of a future where mobility is not just about
+        movement, but about connecting people, ideas, and opportunities in a
+        responsible and sustainable way. <br /><br />
+      </p>
+    </div>
+    <br />
+
+    <div class="section">
+      <h3>IDAI Bullet Train Station: IDAI HyperRail Network</h3>
+      <center>
+        <img src="Station.jpg" width="45%" />
+      </center>
+      <br /><br />
+      <p>
+        The IDAI Bullet Train Station stands as a futuristic hub of speed,
+        efficiency, and ceremonial pride. Its vast arched glass-and-steel roof
+        floods the interior with natural light, symbolizing openness and
+        progress. The sleek bullet train, marked with the bold IDAI logo, rests
+        on the tracks as passengers move along the platform, reflecting the
+        daily rhythm of employees and citizens united in motion. <br /><br />
+
+        The shield-like emblem above the entrance reinforces strength and trust,
+        making the station not just a transit point but a landmark of identity.
+        The design balances elegance with functionality, ensuring that every
+        journey begins in an atmosphere of dignity and modernity. <br /><br />
+
+        Surrounding infrastructure, including elevated pathways and the visible
+        proximity of air traffic, highlights integration with the wider
+        transportation network. This station is more than a stop—it is a
+        ceremonial gateway linking the nation’s workforce to its cities,
+        industries, and future ambitions. <br /><br />
+
+        In essence, the IDAI Bullet Train Station embodies speed, unity, and
+        progress. It ensures that employees travel with honor and efficiency,
+        while the state itself demonstrates its commitment to innovation and
+        collective strength.<br /><br />
+      </p>
+    </div>
+
+    <div class="section">
+      <h3>IDAI International Airport</h3>
+      <center>
+        <img src="Airport.jpg" width="45%" />
+      </center>
+      <br /><br />
+      <p>
+        The IDAI International Airport stands as a gateway of progress and
+        connectivity, embodying both futuristic design and ceremonial grandeur.
+        Its sweeping curved rooflines and expansive glass facades symbolize
+        openness, innovation, and transparency, while the control tower and
+        runways highlight precision and authority in global travel. <br /><br />
+
+        The golden light that bathes the terminal enhances its aura of majesty,
+        making it not just a transportation hub but a landmark of pride for the
+        Sovereign State. Elevated roadways and modern infrastructure surrounding
+        the airport reflect efficiency and seamless mobility, ensuring that
+        employees and citizens experience smooth journeys. <br /><br />
+
+        Planes taking off and landing represent freedom, ambition, and the
+        state’s reach beyond borders. This airport is more than a point of
+        departure—it is a ceremonial bridge connecting IDAI to the wider world,
+        reinforcing its role as a guardian of humanity and a leader in modern
+        advancement. <br /><br />
+
+        In essence, the IDAI International Airport is both a symbol of unity and
+        a hub of progress. It ensures that every journey carries the dignity of
+        the state, blending functionality with honor, and marking IDAI’s
+        presence on the global stage.<br /><br />
+      </p>
+      <br /><br />
+    </div>
+
+    <div class="section">
+      <h3>IDAI Sky Port</h3>
+      <center>
+        <img src="IDAI Sky Port.jpg" />
+      </center>
+      <br />
+      <p>
+        The IDAI Sky Port stands as a monumental gateway to the skies, embodying
+        the vision of guardianship and progress. Rising with futuristic
+        architecture, it is designed not only as a transport hub but also as a
+        ceremonial landmark that reflects the values of unity, resilience, and
+        stewardship. Its towering spires and expansive glass domes symbolize
+        openness to the world, while its golden accents echo the dignity of
+        tradition blended with modernity.<br /><br />
+
+        Within its vast terminals, the Sky Port integrates advanced aerospace
+        technology with cultural harmony. Bullet trains, airships, and IDAI
+        Airways converge seamlessly, offering travelers a sense of fluid
+        connection between earth and sky. The design emphasizes efficiency and
+        grandeur, ensuring that every journey begins with a feeling of purpose
+        and pride. The central atrium, adorned with celestial motifs, serves as
+        a reminder of humanity’s shared destiny.<br /><br />
+
+        The Sky Port is more than infrastructure; it is a ceremonial sanctuary.
+        Interfaith prayer halls, gardens of gratitude, and halls of justice are
+        woven into its structure, making it a place where travel meets
+        reflection. Visitors experience not only movement but also meaning, as
+        the port embodies the covenant of eternity that IDAI Universe
+        upholds.<br /><br />
+
+        Ultimately, the IDAI Sky Port is a beacon of hope and innovation. It
+        represents the blending of technology and spirituality, commerce and
+        culture, guardianship and freedom. Every departure and arrival becomes
+        part of a larger narrative—one that celebrates humanity’s journey toward
+        unity and resilience under the guardianship of IDAI Universe.
+      </p>
+      <br />
+    </div>
+
+    <div class="section">
+      <h3>IDAI Grand Bridge of Renewal</h3>
+      <center>
+        <img src="IDAI Grand Bridge of Renewal.jpg" />
+      </center>
+      <br /><br />
+
+      <p>
+        The IDAI Grand Bridge of Renewal stands as one of the most iconic
+        engineering marvels of your corporate nation. Stretching across a wide
+        river, it connects districts and ministries with a sense of unity and
+        progress. Its massive arching supports and intricate suspension cables
+        symbolize both strength and balance, while the golden sunset often casts
+        a radiant glow across its surface, making it a landmark of hope and
+        continuity. <br /><br />
+
+        The bridge is not only a physical connector but also a cultural emblem.
+        Citizens see it as a passage from past struggles to future
+        possibilities, embodying the philosophy of guardianship, hope, and
+        justice. Its design blends modern engineering with symbolic
+        storytelling, ensuring that every traveler feels part of a larger
+        journey toward renewal. <br /><br />
+
+        At its base, landscaped areas with greenery, pathways, and water
+        features create a serene environment. Families gather here,
+        professionals commute, and visitors marvel at its grandeur. The bridge
+        thus serves both practical and ceremonial purposes, reinforcing IDAI’s
+        vision of blending technology with humanity. <br /><br />
+
+        Ultimately, the IDAI Grand Bridge of Renewal is more than
+        infrastructure. It is a living monument to resilience and progress,
+        reminding every citizen that renewal is not just about crossing from one
+        side to another, but about embracing a future filled with promise and
+        unity.
+      </p>
+      <br /><br />
+    </div>
+    <br />
+
+    <div class="section">
+      <h3>IDAI Aquilon Passage: Under-water Tunnel</h3>
+      <center>
+        <img src="IDAI Aquilon Passage.jpg" />
+      </center>
+      <br />
+      <p>
+        The IDAI Aquilon Passage is a masterpiece of futuristic engineering,
+        built as a fully functional underwater tunnel for cars. Unlike the Azure
+        Sentinel, which is purely for entertainment, Aquilon Passage serves as a
+        vital transport artery, allowing vehicles to glide beneath the ocean in
+        a safe, high-tech environment. Its sleek design and neon-lit arches
+        create a surreal driving experience, blending utility with spectacle.<br /><br />
+
+        Inside the tunnel, the road surface is engineered to remain resilient
+        against moisture, with reflective wet textures that amplify the glow of
+        blue and orange lights. Cars move smoothly through the passage, guided
+        by advanced navigation systems and monitored by underwater drones that
+        ensure safety and efficiency. The atmosphere feels like a fusion of
+        science fiction and modern transport innovation.<br /><br />
+
+        Above the tunnel, the ocean surface and aquatic vehicles add to the
+        sense of immersion. The structure is reinforced to withstand immense
+        underwater pressure, while maintaining transparency in certain sections
+        so drivers can glimpse the marine world outside. This balance of
+        strength and beauty makes Aquilon Passage more than just
+        infrastructure—it is an experience.<br /><br />
+
+        Ultimately, the Aquilon Passage symbolizes IDAI’s vision of blending
+        technology with nature. It is not only a transport solution but also a
+        celebration of human ingenuity, offering drivers a journey that feels
+        both practical and extraordinary.
+      </p>
+    </div>
+    <br /><br />
+
+    <div class="section">
+      <h3>
+        ✨ IDAI Celestial Arc ✨ — “Connecting Cities, Bridging Innovation”
+      </h3>
+      <center>
+        <img src="IDAI Celestial Arc.jpg" />
+      </center>
+      <br />
+      <p>
+        The IDAI Celestial Arc is the largest fly-over ever constructed in the
+        IDAI Universe, stretching more than 150 kilometers across interconnected
+        cities. It is a monumental symbol of progress, designed not only as a
+        transport solution but also as a breathtaking architectural landmark
+        that embodies innovation and unity. Its illuminated pathways and
+        towering bridges create a spectacle visible from miles away, especially
+        under the night sky.<br /><br />
+
+        The Arc connects major urban centers, allowing seamless movement of
+        vehicles, flying crafts, and pedestrians. Multi-lane highways run across
+        its elevated structure, while aerial routes accommodate futuristic
+        hovercrafts and drones. This integration of ground and air transport
+        makes the Celestial Arc a hub of connectivity, ensuring that people and
+        goods flow effortlessly across the IDAI Universe.<br /><br />
+
+        At night, the Arc transforms into a glowing ribbon of light. Neon
+        illuminations, synchronized with the auroras above, create a surreal
+        atmosphere that blends technology with cosmic beauty. The bridges
+        themselves are reinforced with advanced materials, designed to withstand
+        immense loads while maintaining elegance and transparency in certain
+        sections for panoramic views.<br /><br />
+
+        Beyond its engineering brilliance, the Celestial Arc represents IDAI’s
+        vision of bridging innovation with human experience. It is more than
+        infrastructure—it is a living monument to guardianship, creativity, and
+        the boundless ambition of the IDAI Universe.
+      </p>
+      <br /><br />
+    </div>
+
+    <div class="section">
+      <h3>IDAI Skyway Network</h3>
+      <center>
+        <img src="IDAI Skyway Network.jpg" />
+      </center>
+      <br />
+      <p>
+        The IDAI Skyway Network is one of the most ambitious infrastructure
+        projects in the IDAI Universe, spanning over 100 kilometers of elevated,
+        sky-based roads. It is designed to rise above the cityscape, weaving
+        through skyscrapers and across rivers, offering a seamless connection
+        between urban centers while showcasing futuristic engineering. The
+        Skyway is not just a road—it is a symbol of progress and vision.<br /><br />
+
+        Vehicles glide along its multi-layered highways, supported by advanced
+        materials that ensure durability and safety at such heights. Autonomous
+        cars and buses dominate the lanes, while aerial routes integrate
+        smoothly with flying crafts, creating a hybrid transport system that
+        blends ground and sky. This duality makes the Skyway a marvel of
+        efficiency and innovation.<br /><br />
+
+        At the heart of the network lies central hubs, where glowing holographic
+        platforms and digital screens provide real-time traffic updates,
+        navigation assistance, and environmental monitoring. These hubs act as
+        both control centers and public spaces, allowing citizens to interact
+        with the technology that powers their daily journeys. The design
+        emphasizes transparency, accessibility, and futuristic aesthetics.<br /><br />
+
+        The Skyway Network ultimately represents IDAI’s philosophy of bridging
+        innovation with human experience. It is more than a transport system—it
+        is a living monument to guardianship, creativity, and the boundless
+        ambition of the IDAI Universe, turning every journey into an elevated
+        adventure.
+      </p>
+    </div>
+    <br /><br />
+
+    <div class="section">
+      <h3>IDAI Subterranean Hyperloops</h3>
+      <center>
+        <img src="IDAI Subterranean Hyperloops.jpg" />
+      </center>
+      <br />
+
+      <p>
+        The IDAI Subterranean Hyperloops represent the most advanced underground
+        transport system in the IDAI Universe. Unlike elevated skyways or
+        surface-level highways, these hyperloops run deep beneath the cities,
+        creating a seamless and ultra-fast connection route shielded from
+        external weather and congestion. Their design emphasizes speed,
+        sustainability, and futuristic aesthetics, making them both practical
+        and visually striking.<br /><br />
+
+        Passengers travel in sleek, high-speed pods that glide through
+        vacuum-sealed tunnels powered by magnetic levitation. This reduces
+        friction to near zero, allowing extraordinary speeds while maintaining
+        comfort and safety. The tunnels are illuminated with glowing blue and
+        purple lights, turning each journey into an immersive experience that
+        feels like traveling through a cosmic pathway beneath the earth.<br /><br />
+
+        The subterranean network links major urban centers, industrial hubs, and
+        residential districts, ensuring accessibility across the IDAI Universe.
+        Stations are integrated with smart infrastructure, offering real-time
+        updates, holographic navigation, and eco-friendly facilities.
+        Landscaping and green zones above ground highlight IDAI’s commitment to
+        harmony between innovation and environment.<br /><br />
+
+        Ultimately, the Subterranean Hyperloops are more than transport—they are
+        a symbol of guardianship and ambition. They embody IDAI’s vision of
+        redefining mobility, bridging cities with unmatched speed, and creating
+        a future where underground travel is as inspiring as it is efficient.
+      </p>
+    </div>
+    <br />
+
+    <div class="section">
+      <h3>IDAI Aquatic Highways</h3>
+      <center>
+        <img src="IDAI Aquatic Highways.jpg" />
+      </center>
+      <br />
+      <p>
+        The IDAI Aquatic Highways are a visionary transport system designed to
+        bring elegance and innovation to water-based mobility in the IDAI
+        Universe. Unlike traditional waterways, these highways are illuminated
+        with color-coded paths that guide sleek, autonomous watercrafts across
+        rivers and coastal zones. The result is a seamless blend of technology
+        and nature, transforming everyday travel into a futuristic
+        experience.<br /><br />
+
+        Each aquatic route is carefully engineered with smart navigation
+        systems, ensuring that vessels move safely and efficiently without
+        congestion. Docking stations along the highways provide real-time
+        updates, holographic guidance, and eco-friendly facilities, making the
+        system both practical and sustainable. The streamlined design of the
+        watercrafts reflects luxury and speed, offering passengers comfort while
+        maintaining environmental harmony.<br /><br />
+
+        The highways are bordered by glowing structures that act as both
+        aesthetic markers and functional guidance systems. These lights create a
+        vibrant spectacle, especially at night, when the waterways resemble
+        illuminated ribbons flowing through the city. The integration of
+        advanced infrastructure with natural water bodies highlights IDAI’s
+        commitment to innovation without sacrificing ecological balance.<br /><br />
+
+        Ultimately, the Aquatic Highways symbolize IDAI’s ambition to redefine
+        urban mobility. They are more than transport routes—they are living
+        monuments to creativity, guardianship, and the boundless possibilities
+        of blending technology with the natural world.
+      </p>
+      <br />
+    </div>
+
+    <div class="section">
+      <h3>IDAI Sentinel Lanes</h3>
+      <center>
+        <img src="IDAI Sentinel Lanes.jpg" />
+      </center>
+      <br />
+      <p>
+        The IDAI Sentinel Lanes are a futuristic transport system designed
+        specifically for automated cargo and drone movement across the IDAI
+        Universe. Unlike conventional highways, these lanes are multi-layered
+        corridors illuminated with glowing pathways that guide autonomous
+        vehicles and aerial drones in perfect synchronization. The system
+        ensures that goods flow seamlessly through cities, industrial hubs, and
+        ports without human intervention.<br /><br />
+
+        On the ground, sleek cargo vehicles travel at high speeds along smart
+        lanes equipped with motion sensors and AI-driven traffic management.
+        Above them, fleets of drones fly in formation, carrying packages and
+        supplies with precision. Together, they create a dual-level transport
+        network that maximizes efficiency and minimizes congestion, redefining
+        how logistics operate in a modern metropolis.<br /><br />
+
+        The infrastructure is supported by towering hubs and observation
+        platforms, where drones dock, recharge, and receive navigation updates.
+        These hubs act as both control centers and distribution points, ensuring
+        that every delivery is tracked and optimized. The glowing accents and
+        futuristic architecture make the Sentinel Lanes not only functional but
+        visually striking.<br /><br />
+
+        Ultimately, the Sentinel Lanes embody IDAI’s vision of innovation and
+        guardianship. They transform cargo transport into a fully automated,
+        eco-friendly system, symbolizing progress and the boundless ambition of
+        the IDAI Universe.
+      </p>
+      <br />
+    </div>
+
+    <div class="section">
+      <h3>IDAI Quantum Gateways</h3>
+      <center>
+        <img src="IDAI Quantum Gateways.jpg" />
+      </center>
+      <br />
+      <p>
+        The IDAI Quantum Gateways are the most advanced portal and
+        tele-transport hubs in the IDAI Universe, designed to revolutionize
+        mobility through wormhole and teleportation technology. Unlike
+        conventional transport systems, these gateways allow instant travel
+        across vast distances, connecting cities, regions, and even dimensions
+        with seamless precision. Their glowing arcs and energy fields symbolize
+        the merging of science and imagination. Each gateway is powered by
+        stabilized wormhole generators, creating safe passageways for both
+        individuals and vehicles. The portals are monitored by advanced AI
+        systems that regulate entry, synchronize destinations, and ensure
+        flawless transitions. This makes the Quantum Gateways not only efficient
+        but also secure, eliminating the delays and risks of traditional travel.
+        The hubs themselves are architectural marvels, surrounded by futuristic
+        towers and control centers where operators oversee the flow of travelers
+        and cargo. Digital panels provide real-time updates, while holographic
+        interfaces guide users through the teleportation process. The vibrant
+        energy fields of the portals create a spectacle that blends cosmic
+        beauty with technological mastery. Ultimately, the Quantum Gateways
+        embody IDAI’s vision of transcending boundaries. They are more than
+        transport—they are bridges between worlds, symbols of guardianship and
+        innovation, and living monuments to the limitless ambition of the IDAI
+        Universe.
+      </p>
+    </div>
+
+    <div class="section">
+      <h3>IDAI Leviathan Spans</h3>
+      <center>
+        <img src="IDAI Leviathan Spans.jpg" />
+      </center>
+      <br />
+      <p>
+        The IDAI Leviathan Spans are monumental hover bridges that redefine the
+        concept of connectivity in the IDAI Universe. Suspended above rivers and
+        valleys, they glide effortlessly with advanced anti-gravity technology,
+        creating a seamless passageway for vehicles and flying crafts. Their
+        illuminated arches and neon pathways make them both functional and
+        visually spectacular, standing as symbols of futuristic engineering.<br /><br />
+
+        Each span is designed to accommodate autonomous cars, hovercrafts, and
+        aerial vehicles simultaneously. The bridges adapt dynamically to traffic
+        flow, guided by AI systems that ensure safety and efficiency. This
+        integration of ground and sky transport makes the Leviathan Spans more
+        than just bridges—they are living arteries of innovation.<br /><br />
+
+        The structures themselves are reinforced with advanced materials,
+        capable of withstanding immense loads while maintaining elegance. Their
+        glowing surfaces reflect the harmony between technology and nature,
+        offering panoramic views of the surrounding landscapes. At night, the
+        Leviathan Spans transform into radiant ribbons across the horizon,
+        visible from miles away.<br /><br />
+
+        Ultimately, the Leviathan Spans embody IDAI’s vision of guardianship and
+        ambition. They are not only transport solutions but also monuments of
+        creativity, bridging cities and communities while inspiring awe. In the
+        IDAI Universe, they stand as proof that infrastructure can be both
+        practical and poetic.
+      </p>
+      <br />
+    </div>
+
+    <div class="section">
+      <h3>IDAI Orbit Loop</h3>
+      <center>
+        <img src="IDAI Orbit Loop.jpg" />
+      </center>
+      <br />
+      <p>
+        The IDAI Orbit Loop, also known as the Energy Rail Loops, is one of the
+        most spectacular transport marvels in the IDAI Universe. Designed as a
+        fusion of speed, sustainability, and futuristic aesthetics, it consists
+        of elevated looping tracks illuminated with radiant blue and purple
+        energy. These loops are powered by advanced energy systems, symbolizing
+        the seamless integration of mobility and cosmic innovation.<br /><br />
+
+        High-speed trains glide along the spiraling pathways, propelled by
+        magnetic levitation and renewable energy sources. The loops are
+        engineered to maximize efficiency, reducing travel time between cities
+        while offering passengers a thrilling panoramic view of the urban
+        skyline. The design itself is a celebration of motion, with curves and
+        spirals that embody both elegance and engineering mastery.<br /><br />
+
+        Above the loops, flying vehicles complement the system, creating a
+        multi-layered transport network that blends ground and aerial mobility.
+        The Orbit Loop stations are equipped with holographic navigation, smart
+        energy grids, and eco-friendly facilities, ensuring that every journey
+        is both technologically advanced and environmentally conscious.<br /><br />
+
+        Ultimately, the IDAI Orbit Loop is more than a transport system—it is a
+        living monument to guardianship and ambition. It represents the
+        boundless creativity of the IDAI Universe, turning every ride into an
+        elevated adventure powered by energy, innovation, and vision.
+      </p>
+    </div>
+    <br />
+
+    <div class="section">
+      <h3>IDAI Strato sports</h3>
+      <center>
+        <img src="IDAI Strato sports.jpg" />
+      </center>
+      <br />
+      <p>
+        The IDAI Strato Sports are the pinnacle of inter-city air transit in the
+        IDAI Universe, designed to connect metropolitan hubs through elevated
+        sky routes. Unlike conventional highways, these pathways are
+        energy-guided lanes suspended in the atmosphere, where sleek hovercars
+        and shuttles glide seamlessly across vast distances. Their neon-lit arcs
+        and dynamic curves make them both functional and visually
+        captivating.<br /><br />
+
+        Each Strato Sports route is powered by advanced propulsion and
+        navigation systems, ensuring smooth traffic flow between cities.
+        Autonomous aerial vehicles dominate the lanes, supported by AI-driven
+        coordination that prevents congestion and maximizes efficiency. Skyports
+        act as gateways, where passengers embark and disembark with ease,
+        blending convenience with futuristic design.<br /><br />
+
+        The infrastructure integrates towering hubs and digital control centers,
+        where holographic panels provide real-time updates on routes, weather,
+        and traffic. These hubs also serve as cultural landmarks, symbolizing
+        the union of technology and human ambition. The glowing pathways above
+        the cityscapes create a spectacle that reflects IDAI’s vision of
+        mobility elevated to the skies.<br /><br />
+
+        Ultimately, the Strato Sports are more than transport—they are a
+        celebration of guardianship and creativity. They embody IDAI’s mission
+        to bridge cities with speed, elegance, and innovation, turning every
+        journey into an aerial adventure across the boundless horizon.
+      </p>
+      <br />
+    </div>
+    <form class="super">
+      <center>
+        <h1>Explore More:</h1>
+        <a href="#" class="btn-special s">System and paths</a><br />
+        <a href="vehicle.html" class="btn-special">Vehicles</a><br />
+        <a href="fleet.html" class="btn-special">Fleets</a>
+      </center>
+    </form>
+    <br /><br />
+
+    <!-- Footer -->
+    <br />
+    <footer>
+      <p>© IDAI: Inspiring Trust Through Innovation. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
