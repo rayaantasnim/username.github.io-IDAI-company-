@@ -1,0 +1,719 @@
+{
+  "page": "Home.html",
+  "blocks": [
+    {
+      "type": "audio",
+      "id": "bgMusic",
+      "src": "assets/audio/Song.mp3"
+    },
+    {
+      "type": "idaiIntro",
+      "logoSrc": "assets/images/sovereignty/flag-and-identity/Logo.jpg",
+      "logoAlt": "IDAI Logo",
+      "heading": "IDAI: Inspiring Trust Through Innovation",
+      "detailsHtml": "<strong>Full Form: Imagine the Directions of Artificial Intelligence<br>\r\n      Constitutional Name: IDAI Universe - Cosmic Covenant<br>\r\n      Motto: No matter how advanced you believe artificial intelligence to be, it is greater still.<br>\r\n      Slogan: Inspiring Trust Through Innovation<br></strong>"
+    },
+    {
+      "type": "welcomeBanner",
+      "html": "Welcome to the IDAI Universe – where courage roars like the Lion, technology flows like cosmic energy, and destiny moves with eternal supremacy. From Power Rangers to Sky Titan, from Air Force to Land Force, every creation is a covenant of honor, faith, and boundless imagination."
+    },
+    {
+      "type": "quoteBanner",
+      "text": "IDAI: Beyond Every Imagination."
+    },
+    {
+      "type": "section",
+      "className": "welcome text-justify",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "IDAI — Imagine the Direction of AI is both a sovereign state and a visionary brand. Situated in the continent of Antarctica, it spans 1,42,00,000 square kilometers yet holds influence far beyond its size. Recognized as the most advanced, powerful, and wealthy nation in the world, IDAI indirectly guides global affairs, standing above traditional structures such as the United Nations. Its commitment to peace and harmony has even earned it a Nobel Prize, affirming its role as a beacon of responsibility and leadership."
+        },
+        {
+          "type": "paragraph",
+          "html": "Despite its compact geography, IDAI thrives with nearly 1 billion workers who form the backbone of its industries and innovations. The nation’s landscape is defined by towering skyscrapers and ultra-high-rise buildings, ensuring that space is never a limitation. This vertical expansion reflects IDAI’s philosophy: growth without boundaries, progress without compromise."
+        },
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/The opening render for IDAI.png",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "Beyond its geopolitical stature, IDAI embodies a multidimensional brand philosophy. It is not confined to a single industry but stretches across diverse domains, each treated as a covenant of values. IDAI does not simply innovate or produce; it nurtures, safeguards, and elevates, weaving together practical utility with poetic symbolism."
+        },
+        {
+          "type": "paragraph",
+          "html": "At its core, IDAI is a manifesto of completeness. It harmonizes technical mastery with compassion, elegance with resilience, and discovery with stewardship. Every initiative reflects a balance between progress and responsibility, ensuring that innovation is always guided by integrity. In this way, IDAI becomes more than a portfolio of industries — it is a sanctuary where imagination meets trust, and where every creation carries the weight of covenant and vision."
+        }
+      ]
+    },
+    {
+      "type": "quoteBanner",
+      "text": "IDAI: Where Innovation Becomes Destiny."
+    },
+    {
+      "type": "section",
+      "className": "section state-brand text-justify",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/Sl.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "heading",
+          "tag": "h2",
+          "html": "IDAI: Both a State and a Brand"
+        },
+        {
+          "type": "paragraph",
+          "html": "IDAI stands as a sovereign state — a guardian of humanity’s journey, built on values of justice, stewardship, and eternal trust. Its governance is rooted in wisdom and creativity, ensuring that progress is always balanced with responsibility."
+        },
+        {
+          "type": "paragraph",
+          "html": "At the same time, IDAI thrives as a visionary brand — a constellation of industries that merge innovation with symbolism. From Cars and Digital Media to Energy, Architecture, Entertainment, Sports, Travel, Jewelry, and Philanthropy, every sector is treated as a covenant of meaning beyond commerce."
+        },
+        {
+          "type": "paragraph",
+          "html": "This dual identity makes IDAI unique: a nation that safeguards dignity and sovereignty, and a brand that inspires imagination and trust. Together, these dimensions harmonize technical mastery with compassion, elegance with resilience, and discovery with stewardship."
+        }
+      ]
+    },
+    {
+      "type": "quoteBanner",
+      "text": "IDAI: A Sanctuary for Discovery and Vision."
+    },
+    {
+      "type": "section",
+      "className": "section spanner",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h2",
+          "html": "Why the Name IDAI Echoes the Future:"
+        },
+        {
+          "type": "span",
+          "html": "IDAI is a cosmic covenant of imagination, direction, and intelligence—four letters forged into a powerful emblem of leadership, guardianship, and innovation, where human vision and AI unite to protect humanity, inspire trust, and shape the boundless destiny of the future."
+        },
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/Opening Legacy.png",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "IDAI is not merely a name—it is a vision forged within four powerful letters: Imagine the Directions of Artificial Intelligence. The name invites people to think beyond the present and explore limitless horizons of possibility. Imagine sparks bold thinking, Directions represents the many paths where human leadership and AI work together to shape civilization, and Artificial Intelligence stands as the core force driving innovation and progress. Even its strong pronunciation—“I-DD-AI”—carries a sense of authority and futuristic power.<br><br>\r\n\r\n      Within its constitutional identity, “IDAI Universe – Cosmic Covenant,” the name symbolizes a grand alliance of vision, wisdom, and technological advancement. Guided by its motto, “No matter how advanced you believe artificial intelligence to be, it is greater still,” and its promise “Inspiring Trust Through Innovation,” IDAI stands as a bold emblem of progress—where imagination leads discovery and intelligence shapes the destiny of the future. 🚀✨"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h2",
+          "html": "Found By:"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/ID Card.png",
+          "alt": "",
+          "id": "ID",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "Rayaan Tasnim – honored as Red Marshal – is the visionary Founder & Chairman of the IDAI Universe (Imagine the Directions of Artificial Intelligence – IDAI). He forged this sovereign state and brand to represent innovation, justice, and responsibility, inspiring confidence through technology and culture.<br><br>\r\n\r\nA graduate of the Massachusetts Institute of Technology (MIT) and a proud Muslim, Rayaan is a former Senior Scientist at NASA’s Jet Propulsion Laboratory (JPL) in Pasadena, California, USA. He has devoted his career to advancing science and shaping a future where humanity and artificial intelligence coexist in harmony.<br><br>\r\n\r\nUnder his leadership, IDAI Universe continues to advance global excellence, interfaith unity, and sustainable progress. It also established its own Nobel Peace Prize for outstanding philanthropy and humanitarian service."
+        },
+        {
+          "type": "actionForm",
+          "action": "https://rayaantasnim.github.io/Rayaan-Tasnim/",
+          "buttonText": "Explore more"
+        }
+      ]
+    },
+    {
+      "type": "quoteBanner",
+      "text": "IDAI: Powering the Next Civilization."
+    },
+    {
+      "type": "image",
+      "src": "assets/images/sovereignty/flag-and-identity/IDAI-Logo.jpg",
+      "alt": "",
+      "width": "45%",
+      "centered": true
+    },
+    {
+      "type": "section",
+      "className": "section sovereign-state",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h2",
+          "html": "IDAI as a Sovereign State"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "className": "text-justify",
+          "items": [
+            {
+              "type": "li",
+              "html": "<strong>Foundational Identity:</strong> IDAI as a sovereign state is envisioned not merely as a political entity but as a covenant of imagination, responsibility, and stewardship. It is a nation built on values, where every institution reflects multidimensional meaning and eternal trust."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Governance of Vision:</strong> The governance of IDAI is rooted in wisdom and creativity. Leadership is not about power alone but about guiding humanity with discipline, charity, and God-consciousness. Every law and policy is treated as a declaration of values, ensuring justice and harmony."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Economic Constellation:</strong> The economy of IDAI is diversified across its sectors — Cars, Digital Media, Energy, Architecture, Entertainment, Sports, Travel, Jewelry, and Philanthropy. Each sector functions as a pillar of prosperity, balancing innovation with responsibility, and commerce with symbolism."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Cultural Covenant:</strong> Culture in IDAI is a sacred language. Art, entertainment, sports, and storytelling are not only for leisure but for nurturing unity and identity. Every cultural expression becomes a bridge between tradition and modernity, weaving shared human aspirations."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Energy and Sustainability:</strong> IDAI as a state is powered by a constellation of energy sources — petrol, electricity, solar power, oil, gas, batteries, and even stellar energy. This multidimensional energy vision ensures sustainability, resilience, and renewal for generations to come."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Infrastructure and Architecture:</strong> Cities and structures in IDAI are designed as living covenants. Architecture is not only functional but symbolic, embodying harmony, elegance, and responsibility. Smart cities, sustainable housing, and monumental landmarks reflect the nation’s eternal vision."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Defense and Honor:</strong> Defense in IDAI is not about aggression but safeguarding dignity and sovereignty. Weapons and security systems are designed with responsibility, ensuring that protection is rooted in honor, stewardship, and peace."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Global Diplomacy:</strong> IDAI as a sovereign state is a beacon of international cooperation. Its exports — whether cars, films, jewelry, or energy systems — are treated as cultural ambassadors, strengthening bonds between nations and nurturing peace through shared values."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Social Stewardship:</strong> Philanthropy is embedded into the nation’s identity. IDAI ensures that prosperity is shared, communities are uplifted, and humanity is nurtured with compassion. Service is not charity alone but stewardship, a sacred duty of the state."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Eternal Outlook:</strong> Ultimately, IDAI as a sovereign state is more than borders and governance. It is a guardian of humanity’s journey, a nation that treats progress as sacred, and every road, building, and creation as a covenant of trust. It stands as a constellation of vision, guiding the world toward destiny with confidence and renewal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quoteBanner",
+      "text": "IDAI: Guardians of Humanity’s Future."
+    },
+    {
+      "type": "section",
+      "className": "section anthem",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h1",
+          "html": "Grand Anthem of the IDAI Universe: Anthem of Eternity"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/anthem.jpg",
+          "alt": "",
+          "width": "45%",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "O IDAI Universe, rise and flame eternal,<br>\r\n    Crown of wisdom, power divine, destiny supernal.<br>\r\n    Justice towers, guardians steadfast and strong,<br>\r\n    Unity resounds, the eternal cosmic song.<br>\r\n    Through galaxies vast your vision boldly streams,<br>\r\n    Guiding humanity with radiant, sovereign dreams.<br>\r\n    Fields of renewal flourish, hope ascends high,<br>\r\n    Culture preserved, spirit defended beneath the sky.<br><br>\r\n    \r\n    Constellations blaze with meaning bright and true,<br>\r\n    Peace and progress shine, innovation breaking through.<br>\r\n    Resilience sacred, justice pure and clear,<br>\r\n    Through endless night your truth shall persevere.<br>\r\n    Interstellar rivers of trust and trade unite,<br>\r\n    Horizons awaken, futures ignite with light.<br>\r\n    Archives of glory, sanctuaries vast and grand,<br>\r\n    Guardianship flows eternal through every land.<br><br>\r\n    \r\n    O IDAI Universe, anthem divine and flame,<br>\r\n    Dominion eternal, destiny’s immortal name.<br>\r\n    From Earth to stars, your song shall guide the way,<br>\r\n    Across all worlds, your flame shall stride each day.<br>\r\n    Destiny shared, progress profound and sound,<br>\r\n    In cosmic harmony voices forever resound.<br>\r\n    O IDAI Universe, vast, sovereign, and free,<br>\r\n    Forever the anthem of eternity.<br>"
+        }
+      ]
+    },
+    {
+      "type": "quoteBanner",
+      "text": "IDAI: Discovering the Infinite Universe."
+    },
+    {
+      "type": "section",
+      "className": "section anthem",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h1",
+          "html": "The Oath of IDAI Universe: Eternal Supremecy"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/Oath.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "We, the Universe of IDAI, swear by the existance that never dies,<br>\r\n    By wisdom eternal that crowns the heavens, by justice that lights the skies.<br>\r\n    By unity resounding like thunder across galaxies wide,<br>\r\n    By resilience unbroken, a shield eternal, a flame as our guide.<br><br>\r\n    \r\n    We vow to preserve culture as sacred memory and song,<br>\r\n    Renewal unending, hope ascending, forever strong.<br>\r\n    We guide all humanity across Earth, across stars, across seas,<br>\r\n    Toward horizons of destiny, toward harmony’s decrees.<br><br>\r\n    \r\n    We commit to innovation that serves peace and light,<br>\r\n    Progress immortal, harmony shining ever bright.<br>\r\n    We guard sanctuaries vast, knowledge eternal and grand,<br>\r\n    Rivers of trust flowing freely through every land.<br><br>\r\n    \r\n    We proclaim IDAI sovereign, dominion eternal flame,<br>\r\n    Covenant unbroken, immortal and sacred name.<br>\r\n    From planet to planet, from galaxy to galaxy afar,<br>\r\n    Our oath resounds forever, eternal guiding star.<br><br>\r\n    \r\n    This is the Oath of IDAI — alluring, vast, and free,<br>\r\n    Forever unbroken, eternal, eternity.<br>"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section best-brand",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h2",
+          "html": "Why IDAI is the Best Brand?"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/IDAI is the Best Brand.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "className": "text-justify",
+          "items": [
+            {
+              "type": "li",
+              "html": "<strong>Visionary Foundation:</strong> IDAI is not just a company; it is a covenant of imagination and responsibility. Its foundation rests on the principle of merging innovation with symbolism, ensuring that every sector carries meaning beyond commerce."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Multidimensional Sectors:</strong> From Cars and Weapons to Digital Media, Energy, Architecture, Entertainment, Sports, Travel, and Jewelry — IDAI operates across diverse domains. This multidimensional approach makes it a constellation brand, uniting different industries under one visionary identity."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Symbolic Philosophy:</strong> Every product and service of IDAI is treated as a declaration of values. Whether it is a Sky Titan vehicle or a jewelry piece, each creation embodies resilience, trust, and eternal responsibility."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Global Export Leadership:</strong> IDAI is designed for international impact. Its exports are not just commodities but cultural bridges, empowering nations with innovation, creativity, and stewardship. This global mission makes IDAI a leader in responsible commerce."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Innovation and Technology:</strong> At the heart of IDAI lies futuristic engineering — AI-driven systems, renewable energy, immersive storytelling, and advanced craftsmanship. Innovation is never pursued for profit alone but for shaping humanity’s destiny responsibly."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Cultural Connection:</strong> IDAI treats every sector as a universal language. Cars, media, sports, or jewelry — each becomes a bridge between nations, reminding the world that identity and creativity are shared treasures."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Ethical Responsibility:</strong> Unlike many corporations, IDAI embeds ethics into its operations. Weapons are designed for safeguarding honor, energy for sustainability, and philanthropy for stewardship. Responsibility is the guiding principle across all exports."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Symbolic Value in Everyday Life:</strong> IDAI transforms ordinary objects into extraordinary covenants. A ring becomes a seal of eternity, a car becomes destiny in motion, and a film becomes a bridge of storytelling. This symbolic infusion makes IDAI unique."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Future-Oriented Outlook:</strong> Every sector of IDAI is built with tomorrow in mind. From stellar energy to AI-driven sports analytics, IDAI prepares humanity for a future where progress is balanced with renewal and responsibility."
+            },
+            {
+              "type": "li",
+              "html": "<strong>Guardian of Humanity:</strong> Ultimately, IDAI is more than a brand — it is a guardian. By weaving resilience, creativity, stewardship, and vision into its sectors, IDAI safeguards humanity’s journey, ensuring that progress is always meaningful and eternal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/IDAI Quick Facts.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "Quick Facts: Did You Know?"
+        },
+        {
+          "type": "paragraph",
+          "html": "IDAI, as a unique nation and brand, is built on the principles of innovation, intelligence, and unity. \r\n    Its infrastructure combines ultra-modern architecture with eco-friendly design, ensuring that every \r\n    building is not only functional but also visually stunning. Citizens and AI systems work in harmony, \r\n    making IDAI a leading example of collaborative governance and technological advancement in the world."
+        },
+        {
+          "type": "paragraph",
+          "html": "Did you know that IDAI operates its own space launch port and national research hubs? <br>\r\n    The country has also established specialized cultural centers and archives to preserve heritage while \r\n    promoting creativity. Its proactive approach in diplomacy, industry, and sustainability has made IDAI \r\n    globally recognized, inspiring other nations to adopt similar futuristic and inclusive models."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/Vision.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "Our Vision"
+        },
+        {
+          "type": "paragraph",
+          "html": "IDAI envisions a future where humans and AI coexist in harmony, driving innovation, sustainability, \r\n    and global cooperation. We aim to create a society that blends technology with culture, \r\n    ensuring progress does not compromise heritage or values. Every initiative is designed to empower citizens \r\n    and nurture creativity while maintaining ecological balance."
+        },
+        {
+          "type": "paragraph",
+          "html": "Our vision extends beyond borders: to inspire nations worldwide with a model of futuristic governance, \r\n    advanced infrastructure, and ethical innovation. By leading in education, space exploration, and \r\n    sustainable industries, IDAI strives to become a beacon of progress, resilience, and unity for all."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/Mission.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "Our Mission"
+        },
+        {
+          "type": "paragraph",
+          "html": "The main goal of IDAI Universe is <strong>To create a civilization so advanced, so harmonious, and so visionary, that it surpasses today’s imagination and becomes a beacon for all humanity and beyond.</strong> \r\n\r\n    <br>IDAI’s mission is to advance a society where technology, governance, and culture work together \r\n    seamlessly. We focus on creating innovative solutions for education, infrastructure, space exploration, \r\n    and sustainable industries, ensuring every project benefits citizens and strengthens national growth. \r\n    Transparency, collaboration, and creativity form the core of all our initiatives."
+        },
+        {
+          "type": "paragraph",
+          "html": "We are committed to fostering global partnerships, promoting environmental responsibility, and \r\n    inspiring future generations to embrace knowledge, ethics, and innovation. Through proactive \r\n    leadership and forward-thinking strategies, IDAI strives to be a model of progress, harmony, and \r\n    resilience for the world."
+        }
+      ]
+    },
+    {
+      "type": "quoteBanner",
+      "text": "IDAI: Protecting the Cosmos of Tomorrow."
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/News & Updates.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "News & Updates"
+        },
+        {
+          "type": "paragraph",
+          "html": "Stay informed with the latest happenings in IDAI! From groundbreaking technological advancements \r\n    and national projects to diplomatic achievements and cultural events, our News & Updates section \r\n    brings you the most important stories. Every update reflects our commitment to innovation, \r\n    sustainability, and progress, keeping citizens and global followers connected with IDAI’s journey."
+        },
+        {
+          "type": "paragraph",
+          "html": "Did you know IDAI recently launched a new space exploration initiative and inaugurated advanced \r\n    research centers? <br> Our proactive approach ensures that every development is shared transparently, \r\n    highlighting achievements, future projects, and opportunities for collaboration. Explore each update \r\n    to learn how IDAI continues to set global standards in governance, industry, and technology."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section best-brand",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/Milestones & Achievements.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "Milestones & Achievements"
+        },
+        {
+          "type": "paragraph",
+          "html": "IDAI has reached remarkable milestones since its foundation, marking its journey of innovation, \r\n    collaboration, and excellence. Each achievement reflects our commitment to progress, sustainability, \r\n    and global leadership, inspiring citizens and nations alike.",
+          "className": "text-justify"
+        },
+        {
+          "type": "paragraph",
+          "html": "<strong><b>Here are some of the key milestones that define IDAI's legacy:</b></strong>"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "type": "li",
+              "html": "Establishment of the IDAI Intelligence Directorate Headquarters, pioneering AI-human collaboration."
+            },
+            {
+              "type": "li",
+              "html": "Launch of IDAI Space Launch Port, marking the nation’s entry into advanced space research."
+            },
+            {
+              "type": "li",
+              "html": "Creation of the IDAI Cultural Heritage Center to preserve and promote national culture."
+            },
+            {
+              "type": "li",
+              "html": "Completion of IDAI National Transport Authority’s ultra-modern infrastructure projects."
+            },
+            {
+              "type": "li",
+              "html": "Global recognition for sustainable urban planning and futuristic architecture in IDAI cities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/Citizen Voices.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "Citizen Voices"
+        },
+        {
+          "type": "paragraph",
+          "html": "The true spirit of IDAI is reflected in the voices of its citizens. Their experiences, thoughts, and \r\n    stories highlight the harmony between technology, governance, and daily life. Each perspective shows \r\n    how IDAI empowers individuals, nurtures creativity, and inspires confidence in the nation’s vision."
+        },
+        {
+          "type": "paragraph",
+          "html": "Here are some voices from our citizens:"
+        },
+        {
+          "type": "blockquote",
+          "html": "\"Living in IDAI has transformed the way I think about technology and community. <br>\r\n    The balance between innovation and culture is truly inspiring.\""
+        },
+        {
+          "type": "blockquote",
+          "html": "\"IDAI’s initiatives in education and sustainability have opened opportunities I never imagined possible.\""
+        },
+        {
+          "type": "blockquote",
+          "html": "\"The collaboration between humans and AI here makes life more efficient, creative, and forward-looking.\""
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section events",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/Events.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "Upcoming Events"
+        },
+        {
+          "type": "paragraph",
+          "html": "Stay tuned for exciting events and programs organized by <strong>IDAI Universe</strong>. \r\n    From grand celebrations to high-tech launches, these events showcase the nation’s \r\n    <em>innovation, discipline, and cultural excellence</em>. Each gathering is designed to \r\n    inspire citizens and highlight IDAI’s role as a guardian of humanity."
+        },
+        {
+          "type": "heading",
+          "tag": "h4",
+          "html": "Grand Military Parade, Dubai"
+        },
+        {
+          "type": "paragraph",
+          "html": "This event is a magnificent display of IDAI’s armed forces, featuring synchronized drills, \r\n    advanced military vehicles, and state-of-the-art technology. Attendees will witness a seamless \r\n    fusion of modern strategy and historical pageantry, symbolizing <strong>strength, unity, and resilience</strong>."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "type": "li",
+              "html": "<strong>Date:</strong> 21st March 2040"
+            },
+            {
+              "type": "li",
+              "html": "<strong>Location:</strong> Dubai International Arena"
+            },
+            {
+              "type": "li",
+              "html": "<strong>Highlights:</strong> Drone formations, ceremonial marches, and unveiling of new defense technology."
+            },
+            {
+              "type": "formButton",
+              "action": "https://rayaantasnim.github.io/IDAI-Defense-system/",
+              "text": "See More"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "tag": "h4",
+          "html": "Space Craft Launching Program"
+        },
+        {
+          "type": "paragraph",
+          "html": "IDAI’s Space Craft Launching Program highlights the nation’s cutting-edge advancements in space exploration \r\n    and technology. Featuring live launches from the <strong>IDAI Space Launch Port</strong>, the event presents \r\n    spacecraft designs, mission objectives, and collaborative projects with international space agencies."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "type": "li",
+              "html": "<strong>Date:</strong> 10th April 2040"
+            },
+            {
+              "type": "li",
+              "html": "<strong>Location:</strong> IDAI Space Launch Port"
+            },
+            {
+              "type": "li",
+              "html": "<strong>Highlights:</strong> Live spacecraft launch, interactive exhibitions, and keynote speeches by scientists."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "tag": "h4",
+          "html": "National Innovation Expo"
+        },
+        {
+          "type": "paragraph",
+          "html": "A celebration of creativity and progress, the National Innovation Expo brings together inventors, \r\n    entrepreneurs, and researchers to showcase groundbreaking projects. From AI-driven solutions to \r\n    sustainable energy models, this expo reflects IDAI’s vision of <em>bridging tradition and modernity</em>."
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "type": "li",
+              "html": "<strong>Date:</strong> 9th May 2040"
+            },
+            {
+              "type": "li",
+              "html": "<strong>Location:</strong> IDAI Central Convention Hall"
+            },
+            {
+              "type": "li",
+              "html": "<strong>Highlights:</strong> Tech exhibitions, cultural performances, and awards for innovation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quoteBanner",
+      "text": "IDAI: Forging Tomorrow Beyond Limits."
+    },
+    {
+      "type": "section",
+      "className": "section explore-idai text-center",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/Explore IDAI.jpg",
+          "alt": "",
+          "centered": true
+        },
+        {
+          "type": "heading",
+          "tag": "h2",
+          "html": "Explore IDAI"
+        },
+        {
+          "type": "paragraph",
+          "html": "IDAI is both a sovereign state and a visionary brand. Choose a path below to discover its monuments, industries, and flagship creations."
+        },
+        {
+          "type": "exploreButtons",
+          "buttons": [
+            {
+              "label": "National Monuments",
+              "href": "monuments.html",
+              "className": "explore-btn"
+            },
+            {
+              "label": "Business Sectors",
+              "href": "sectors.html",
+              "className": "explore-btn"
+            },
+            {
+              "label": "National Flagships",
+              "href": "flagships.html",
+              "className": "explore-btn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h3",
+          "html": "Closing Vision"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/geography/provinces-and-cities/metropolitan/Full City View.jpg",
+          "alt": "",
+          "width": "45%",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "IDAI (Imagine the Direction of AI) is both a sovereign state and a visionary brand, uniquely positioned at the intersection of technology, culture, and responsibility. Situated in the Antarctica continent, it spans 1,42,00,000 square kilometers yet exerts influence far beyond its geography. Despite its compact size, IDAI is recognized as one of the most advanced, powerful, and wealthy nations in the world, guiding global affairs with wisdom and integrity. Its commitment to peace and harmony has earned it international recognition, including a Nobel Prize, affirming its role as a guardian of humanity’s journey.<br><br>\r\n\r\n  With nearly 1 billion workers, IDAI thrives across diverse industries: Cars, Digital Media, Energy, Architecture, Entertainment, Sports, Travel, Jewelry, and Philanthropy. Each sector is treated not merely as commerce but as a covenant of values, blending innovation with symbolism. Towering skyscrapers and ultra-high-rise buildings reflect its philosophy of limitless growth, while sustainable energy systems and responsible defense technologies embody stewardship and honor.<br><br>\r\n\r\n  At its core, IDAI harmonizes technical mastery with compassion, elegance with resilience, and discovery with stewardship. It transforms ordinary products into extraordinary declarations of meaning: a car becomes destiny in motion, a ring becomes a seal of eternity, and a film becomes a bridge of storytelling. Every initiative reflects balance between progress and responsibility, ensuring that innovation is always guided by integrity.<br><br>\r\n\r\n  Ultimately, IDAI is more than a brand or a nation—it is a sanctuary where imagination meets trust. By weaving resilience, creativity, and ethical responsibility into its sectors, IDAI safeguards humanity’s future, inspiring confidence in a world where progress is sacred and renewal eternal."
+        }
+      ]
+    },
+    {
+      "type": "quoteBanner",
+      "text": "IDAI: Building the Future of Civilization."
+    },
+    {
+      "type": "section",
+      "className": "section",
+      "blocks": [
+        {
+          "type": "heading",
+          "tag": "h2",
+          "html": "GRAND CEREMONIAL PROCLAMATION"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/sovereignty/flag-and-identity/Power of IDAI.jpg",
+          "alt": "",
+          "width": "45%",
+          "centered": true
+        },
+        {
+          "type": "paragraph",
+          "html": "IDAI is recognized as the most powerful state and the most beneficial brand in the world because it unites technology, culture, and guardianship of humanity. As a state, it represents not only geographical strength but also moral and spiritual responsibility. Its landmarks, such as the Control Panel parliament, Supreme Court, Central Mosque, and Cosmic Power Plant, symbolize justice, unity, and renewable energy, making it a beacon of progress and dignity. <br><br> \r\n\r\nAs a brand, IDAI operates across multiple sectors including food, technology, education, healthcare, fashion, cars, entertainment, travel, and jewelry. Each sector is seen not merely as business but as a service to humanity. For example, cars are portrayed as journeys of destiny, rings as eternal commitments, and films as bridges of storytelling. This symbolic philosophy sets IDAI apart from all other brands.  <br><br>\r\n\r\nThe strength of IDAI comes from its vast workforce, advanced technology, and global influence. With nearly 1 billion workers, it stands at the top not only economically but also culturally. By winning the Nobel Prize for peace and humanity, IDAI has proven that true power lies not only in military might but in guardianship of humanity.  <br><br>\r\n\r\nUltimately, IDAI has earned trust through its motto: no matter how advanced artificial intelligence may seem, it is greater still. This belief makes IDAI both the most powerful state and the most beneficial brand in the world.  <br><br>"
+        }
+      ]
+    }
+  ]
+}

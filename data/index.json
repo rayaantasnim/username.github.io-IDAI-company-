@@ -1,0 +1,41 @@
+{
+  "page": "index.html",
+  "title": "IDAI Universe: Home Page: Initializing",
+  "altTitle": "IDAI Universe: To Forge the future",
+  "introImage": {
+    "src": "assets/images/sovereignty/flag-and-identity/Intro.png",
+    "alt": "Intro Image"
+  },
+  "lines": [
+    {
+      "id": "l1",
+      "text": "One Universe of Infinite Intelligence.",
+      "delayMs": 3500
+    },
+    {
+      "id": "l2",
+      "text": "Beyond Every Imagination.",
+      "delayMs": 4500
+    },
+    {
+      "id": "l3",
+      "text": "Innovation Among the Stars.",
+      "delayMs": 5550
+    },
+    {
+      "id": "l4",
+      "text": "Powering Humanity Forward.",
+      "delayMs": 6500
+    },
+    {
+      "id": "l5",
+      "text": "The Future Begins Here.",
+      "delayMs": 7500
+    }
+  ],
+  "imageDelayMs": 8500,
+  "hyperDriveDelayMs": 10500,
+  "supernovaDelayMs": 13100,
+  "redirectDelayMs": 15000,
+  "redirectHref": "Home.html"
+}

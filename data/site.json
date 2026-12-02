@@ -1,0 +1,80 @@
+{
+  "siteName": "IDAI Universe — Cosmic Covenant",
+  "brandTitle": "🌐 Imagine the Directions of AI",
+  "brandHref": "Home.html",
+  "founder": "Rayaan Tasnim",
+  "baseUrl": "https://rayaantasnim.github.io/username.github.io-IDAI-company-/",
+  "navLinks": [
+    {
+      "label": "Home",
+      "href": "Home.html",
+      "page": "home"
+    },
+    {
+      "label": "Infrastructure",
+      "href": "monuments.html",
+      "page": "monuments"
+    },
+    {
+      "label": "Provinces",
+      "href": "city.html",
+      "page": "city"
+    },
+    {
+      "label": "Eco-Zones",
+      "href": "Garden.html",
+      "page": "garden"
+    },
+    {
+      "label": "Transport",
+      "href": "Transportation System.html",
+      "page": "transport"
+    },
+    {
+      "label": "Sectors",
+      "href": "sectors.html",
+      "page": "sectors"
+    },
+    {
+      "label": "Flagships",
+      "href": "flagships.html",
+      "page": "flagships"
+    }
+  ],
+  "pages": {
+    "index": "index.html",
+    "intro": "Intro.html",
+    "opening": "opening.html",
+    "home": "Home.html",
+    "city": "city.html",
+    "monuments": "monuments.html",
+    "garden": "Garden.html",
+    "transport": "Transportation System.html",
+    "vehicle": "vehicle.html",
+    "fleet": "fleet.html",
+    "sectors": "sectors.html",
+    "flagships": "flagships.html"
+  },
+  "footerText": "© IDAI: Inspiring Trust Through Innovation. All rights reserved.",
+  "transportExplore": {
+    "heading": "Explore More:",
+    "links": [
+      {
+        "label": "System and paths",
+        "href": "Transportation System.html",
+        "pageKey": "transport"
+      },
+      {
+        "label": "Vehicles",
+        "href": "vehicle.html",
+        "pageKey": "vehicle"
+      },
+      {
+        "label": "Fleets",
+        "href": "fleet.html",
+        "pageKey": "fleet"
+      }
+    ]
+  },
+  "defaultOgImage": "assets/images/sovereignty/flag-and-identity/IDAI-Logo.jpg"
+}

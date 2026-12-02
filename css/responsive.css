@@ -1,0 +1,319 @@
+/* ==========================================================================
+   IDAI Universe - Responsive Stylesheet (Extracted & Consolidated)
+   ========================================================================== */
+
+@media (max-width: 1100px) {
+  .section.anthem h1 {
+    font-size: 20px;
+  }
+
+  .section.events {
+    padding: 15px;
+  }
+
+  .best-brand {
+    margin: 2px !important;
+  }
+
+  .best-brand h2 {
+    margin: 5px !important;
+    padding: 5px !important;
+  }
+
+  .best-brand ol {
+    padding: 0px !important;
+    padding-right: 0px !important;
+  }
+
+  .sovereign-state {
+    margin: 2px !important;
+  }
+
+  .sovereign-state h2 {
+    margin: 5px !important;
+    padding: 5px !important;
+  }
+
+  .sovereign-state ol {
+    padding: 0px !important;
+    padding-right: 0px !important;
+  }
+
+  .section.events h3 {
+    font-size: 24px;
+  }
+
+  .section.events h4 {
+    font-size: 20px;
+  }
+
+  .section.events p,
+  .section.events ul li {
+    font-size: 14px;
+  }
+
+  .section.events img {
+    width: 99%;
+  }
+
+  body {
+    margin-left: 5px !important;
+    margin-right: 5px !important;
+  }
+
+  .min {
+    margin: 20px auto;
+    width: auto;
+    font-size: 15px;
+    border: 1.5px solid #FFD700;
+    padding: 10px;
+  }
+
+  img {
+    width: 90%;
+  }
+
+  .section {
+    margin-left: 3px;
+    margin-right: 3px;
+    width: auto;
+  }
+
+  .section img {
+    width: 99%;
+  }
+
+  .anthem {
+    margin: 10px !important;
+  }
+
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .navbar-brand {
+    font-size: 13px;
+    display: inline-block;
+    margin-left: 15px !important;
+  }
+
+  .navbar-toggler {
+    display: inline-block;
+    margin-left: auto;
+  }
+
+  .navbar-collapse {
+    display: none;
+    width: 100%;
+    background: linear-gradient(90deg, #FFD700, #FF8C00);
+  }
+
+  .navbar-collapse.show {
+    display: block;
+    width: 100%;
+    padding: 8px 12px;
+  }
+
+  .navbar-nav {
+    display: block;
+    width: 100%;
+    margin-right: 0px;
+  }
+
+  .nav-item {
+    display: block;
+    width: 100%;
+  }
+
+  .nav-link {
+    display: block;
+    width: 100%;
+    margin: 4px 0;
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .explore-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .explore-btn {
+    width: 80%;
+    margin-bottom: 15px;
+  }
+
+  section {
+    margin-left: 5px !important;
+    margin-right: 5px !important;
+  }
+
+  .welcome {
+    margin-left: 5px !important;
+    margin-right: 5px !important;
+    padding: 5px !important;
+  }
+
+  .section.anthem p {
+    font-size: 14px;
+  }
+
+  #para,
+  .para {
+    margin-left: 3px;
+    margin-right: 3px;
+    padding: 10px;
+  }
+
+  .super {
+    width: 80% !important;
+    margin-top: 20px !important;
+  }
+
+  .super h1 {
+    font-size: 20px !important;
+  }
+
+  .idai-quote {
+    width: 94%;
+    padding: 24px 16px;
+    padding-top: 5px !important;
+    margin: 55px auto;
+  }
+
+  .idai-quote h2 {
+    font-size: 1.25rem;
+    letter-spacing: 1px;
+    line-height: 1.6;
+    margin-top: 5px !important;
+  }
+
+  .idai-intro {
+    width: 95%;
+    padding: 20px;
+    margin: 20px auto;
+  }
+
+  .idai-logo img {
+    width: 55%;
+  }
+
+  .idai-heading {
+    font-size: 22px;
+    margin: 15px 0;
+  }
+
+  .idai-details {
+    font-size: 15px;
+    padding: 12px;
+    line-height: 1.6;
+  }
+
+  .Time .panel {
+    padding: 3vh 3vw;
+  }
+
+  .Time h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 1000px) {
+  body {
+    margin-left: 3px !important;
+    margin-right: 3px !important;
+    margin-top: 30px !important;
+    padding: 0 !important;
+  }
+
+  body h2 {
+    margin-top: 50px !important;
+  }
+
+  .section {
+    margin: 8px !important;
+    padding: 10px !important;
+    width: auto;
+  }
+
+  .section .section {
+    margin: 5px !important;
+    padding: 8px !important;
+    width: auto;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+  }
+
+  .section .section p {
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    margin: 5px 0 !important;
+  }
+
+  .navbar {
+    padding: 5px !important;
+    margin: 0 !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .navbar-brand {
+    font-size: 12px !important;
+    margin-left: 10px !important;
+  }
+
+  .nav-link {
+    font-size: 13px !important;
+    padding: 6px 10px !important;
+    margin: 3px 0 !important;
+    width: 100%;
+    display: block;
+  }
+
+  .min {
+    margin: 10px auto !important;
+    padding: 8px !important;
+    font-size: 12px !important;
+    width: auto;
+  }
+
+  img {
+    width: 95% !important;
+    margin: 5px auto !important;
+  }
+
+  .events {
+    margin: 5px !important;
+    padding: 12px !important;
+  }
+
+  .best-brand,
+  .sovereign-state,
+  .state-brand {
+    margin: 8px auto !important;
+    padding: 12px !important;
+    width: auto;
+  }
+
+  .explore-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .explore-btn {
+    width: 90% !important;
+    margin-bottom: 10px !important;
+    padding: 12px !important;
+    font-size: 14px !important;
+  }
+
+  footer {
+    padding: 8px !important;
+    font-size: 12px !important;
+  }
+}
